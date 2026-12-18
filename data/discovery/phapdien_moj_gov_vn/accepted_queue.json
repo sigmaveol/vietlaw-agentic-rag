@@ -1,0 +1,33 @@
+{
+  "portal_name": "phapdien.moj.gov.vn",
+  "updated_at": "2026-12-15T11:33:34+00:00",
+  "accepted_count": 1,
+  "items": [
+    {
+      "portal_name": "phapdien.moj.gov.vn",
+      "item_id": "a1df366a-8d87-4f3f-9aa9-2a14ab8c2a3a",
+      "title": "Chứng khoán",
+      "detail_url": "file:///D:/workspace/vn-legal-qa/data/discovery/phapdien_moj_gov_vn/extracted/demuc/a1df366a-8d87-4f3f-9aa9-2a14ab8c2a3a.html",
+      "official_number": "",
+      "attributes_url": null,
+      "diagram_url": null,
+      "download_url": null,
+      "issued_date": null,
+      "effective_date": null,
+      "expiry_date": null,
+      "source_status": "",
+      "raw_doc_type": "Đề mục Pháp điển",
+      "issuing_authority": "",
+      "lastmod": null,
+      "query_keyword": "",
+      "discovered_at": "2026-12-15T11:33:17+00:00",
+      "expected_doc_id": "PHAPDIEN_A1DF366A_8D87_4F3F_9AA9_2A14AB8C2A3A",
+      "screening_status": "ACCEPTED",
+      "matched_domains": [],
+      "matched_topics": [],
+      "predicted_doc_group": "HE_THONG_HOA_PHAP_DIEN",
+      "screening_score": 0.12,
+      "screening_reason": "Khớp lĩnh vực  (điểm sàng lọc=0.12)."
+    }
+  ]
+}

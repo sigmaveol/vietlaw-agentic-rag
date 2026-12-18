@@ -1,0 +1,912 @@
+/* ==========================================================================
+   VietLaw Agentic-RAG v2.0 — Giao diện tối giản phong cách ChatGPT / Gemini
+   Hỗ trợ Light Mode & Dark Mode qua biến CSS + Quasar body--dark
+   ========================================================================== */
+
+:root {
+  --bg-app: #ffffff;
+  --bg-sidebar: #f9f9f9;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f4f4f5;
+  --bg-user-pill: #f4f4f5;
+  --bg-composer: #f4f4f5;
+  --bg-composer-focus: #ffffff;
+  --bg-hover: #ececec;
+  --bg-active: #e8eefc;
+  --text-primary: #0d0d0d;
+  --text-secondary: #52525b;
+  --text-muted: #8e8ea0;
+  --border-subtle: #e5e7eb;
+  --border-strong: #d4d4d8;
+  --accent: #1d4ed8;
+  --accent-soft: #eff6ff;
+  --accent-border: #bfdbfe;
+  --code-bg: #eef2ff;
+  --code-text: #1e3a8a;
+  --code-border: #c7d2fe;
+  --shadow-composer: 0 4px 22px rgba(15, 23, 42, 0.06);
+  --shadow-composer-focus: 0 8px 30px rgba(29, 78, 216, 0.10);
+  --scrollbar-thumb: #d4d4d8;
+  --scrollbar-hover: #a1a1aa;
+}
+
+body.body--dark,
+.theme-dark {
+  --bg-app: #212121;
+  --bg-sidebar: #171717;
+  --bg-surface: #2a2a2a;
+  --bg-subtle: #2f2f2f;
+  --bg-user-pill: #2f2f2f;
+  --bg-composer: #2f2f2f;
+  --bg-composer-focus: #333333;
+  --bg-hover: #2a2a2a;
+  --bg-active: #25334d;
+  --text-primary: #ececec;
+  --text-secondary: #b4b4b4;
+  --text-muted: #8e8ea0;
+  --border-subtle: #323232;
+  --border-strong: #424242;
+  --accent: #60a5fa;
+  --accent-soft: rgba(96, 165, 250, 0.14);
+  --accent-border: rgba(96, 165, 250, 0.32);
+  --code-bg: rgba(59, 130, 246, 0.16);
+  --code-text: #93c5fd;
+  --code-border: rgba(96, 165, 250, 0.35);
+  --shadow-composer: 0 6px 26px rgba(0, 0, 0, 0.32);
+  --shadow-composer-focus: 0 8px 34px rgba(0, 0, 0, 0.48);
+  --scrollbar-thumb: #424242;
+  --scrollbar-hover: #5a5a5a;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  background: var(--bg-app);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--text-primary);
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.nicegui-content {
+  padding: 0 !important;
+  margin: 0 !important;
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  display: flex;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-hover);
+}
+
+nicegui-refreshable {
+  display: flex !important;
+  flex-direction: column !important;
+  width: 100% !important;
+  min-height: 0 !important;
+  flex-shrink: 0 !important;
+}
+
+/* ==========================================================================
+   1. APP SHELL (SIDEBAR | CHAT STAGE | LEGAL CANVAS PANEL)
+   ========================================================================== */
+.app-shell {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  position: relative;
+  background: var(--bg-app);
+  color: var(--text-primary);
+}
+
+/* --- SIDEBAR TRÁI PHONG CÁCH CHATGPT --- */
+.sidebar,
+.app-sidebar {
+  width: 268px;
+  height: 100dvh;
+  min-height: 0;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-sidebar);
+  border-right: 1px solid var(--border-subtle);
+  overflow: hidden;
+  transition: width 0.2s cubic-bezier(0.4, 0, 0.2, 1), transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 30;
+}
+
+.sidebar.sidebar-closed,
+.app-sidebar.sidebar-closed {
+  width: 0;
+  border-right: none;
+}
+
+.sidebar-header {
+  flex-shrink: 0;
+  padding: 12px 12px 6px 12px;
+}
+
+.sidebar-actions {
+  flex-shrink: 0;
+  padding: 4px 10px 8px 10px;
+}
+
+/* Cho phép khu vực danh sách lịch sử co giãn trọn chiều cao Sidebar */
+.sidebar-history-host {
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 4px 10px 12px 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-history-host > nicegui-refreshable {
+  flex: 1 !important;
+}
+
+.sidebar-group-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  padding: 10px 8px 4px 8px;
+  letter-spacing: 0.02em;
+}
+
+.conv-item {
+  padding: 7px 9px;
+  border-radius: 10px;
+  transition: background-color 0.14s ease;
+  min-width: 0;
+  cursor: pointer;
+  color: var(--text-primary);
+}
+.conv-item:hover {
+  background: var(--bg-hover);
+}
+.conv-active {
+  background: var(--bg-active);
+}
+
+.conv-item .conv-actions {
+  opacity: 0;
+  transition: opacity 0.14s ease;
+}
+.conv-item:hover .conv-actions,
+.conv-item.conv-active .conv-actions {
+  opacity: 1;
+}
+
+.sidebar-search-box {
+  background: var(--bg-subtle);
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 0 8px;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+.sidebar-search-box:focus-within {
+  border-color: var(--border-strong);
+  background: var(--bg-surface);
+}
+.sidebar-search-box input {
+  color: var(--text-primary) !important;
+  font-size: 0.78rem !important;
+}
+
+.sidebar-footer {
+  flex-shrink: 0;
+  padding: 10px 12px;
+  border-top: 1px solid var(--border-subtle);
+  background: var(--bg-sidebar);
+}
+
+.sidebar-footer-btn {
+  width: 100%;
+  border-radius: 10px;
+  padding: 7px 10px;
+  transition: background-color 0.14s ease;
+  cursor: pointer;
+}
+.sidebar-footer-btn:hover {
+  background: var(--bg-hover);
+}
+
+/* --- VÙNG CHÍNH (CHAT AREA + LEGAL PANEL) --- */
+.app-main {
+  flex: 1;
+  min-width: 0;
+  height: 100dvh;
+  display: flex;
+  flex-direction: row;
+  overflow: hidden;
+  position: relative;
+  background: var(--bg-app);
+}
+
+.chat-area {
+  flex: 1;
+  min-width: 0;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--bg-app);
+}
+
+/* Header tối giản không viền nặng nề như ChatGPT */
+.chat-header {
+  flex-shrink: 0;
+  height: 52px;
+  padding: 0 16px;
+  background: var(--bg-app);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 10;
+}
+
+/* CHAT STAGE: tự động căn giữa màn hình khi hội thoại trống, chuyển sang cuộn chuẩn khi có tin nhắn */
+.chat-stage {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.chat-area.is-empty-chat .chat-stage {
+  justify-content: center;
+  align-items: center;
+  overflow-y: auto;
+  padding: 16px 20px 36px 20px;
+}
+
+.chat-messages {
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+  width: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 12px 20px 20px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-area.is-empty-chat .chat-messages {
+  flex: 0 0 auto;
+  overflow: visible;
+  padding: 0 0 18px 0;
+  max-width: 768px;
+}
+
+.chat-messages-inner {
+  width: 100%;
+  max-width: 768px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* --- HERO EMPTY STATE (KIỂU CHATGPT / GEMINI) --- */
+.hero-greeting {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  padding: 4px 12px;
+}
+
+.hero-title {
+  font-size: clamp(1.35rem, 2.4vw, 1.85rem);
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  line-height: 1.3;
+}
+
+.hero-subtitle {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  max-width: 560px;
+  line-height: 1.55;
+}
+
+.empty-suggestions-host {
+  width: 100%;
+  max-width: 768px;
+  margin: 14px auto 0 auto;
+}
+
+.chat-area.has-turns .empty-suggestions-host {
+  display: none !important;
+}
+
+.suggestion-chips-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.suggestion-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border-radius: 9999px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  max-width: 360px;
+}
+.suggestion-pill:hover {
+  background: var(--bg-subtle);
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+  transform: translateY(-1px);
+}
+
+/* --- FLOATING PILL COMPOSER (KIỂU CHATGPT / GEMINI) --- */
+.chat-composer {
+  flex-shrink: 0;
+  width: 100%;
+  background: var(--bg-app);
+  padding: 4px 20px 14px 20px;
+}
+
+.chat-area.is-empty-chat .chat-composer {
+  padding: 0;
+  max-width: 768px;
+}
+
+.composer-inner {
+  width: 100%;
+  max-width: 768px;
+  margin: 0 auto;
+}
+
+.composer-pill-box {
+  width: 100%;
+  border-radius: 26px;
+  background: var(--bg-composer);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-composer);
+  padding: 10px 14px 8px 18px;
+  transition: background-color 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.composer-pill-box:focus-within {
+  background: var(--bg-composer-focus);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-composer-focus);
+}
+
+.composer-textarea textarea {
+  min-height: 36px !important;
+  max-height: 180px !important;
+  overflow-y: auto !important;
+  line-height: 1.55 !important;
+  padding: 2px 0 !important;
+  color: var(--text-primary) !important;
+  font-size: 0.94rem !important;
+}
+
+.composer-textarea textarea::placeholder {
+  color: var(--text-muted) !important;
+}
+
+.composer-tool-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 9999px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+.composer-tool-pill:hover {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.composer-send-circle {
+  width: 34px !important;
+  height: 34px !important;
+  min-width: 34px !important;
+  min-height: 34px !important;
+  border-radius: 9999px !important;
+}
+
+/* ==========================================================================
+   2. TIN NHẮN HỘI THOẠI (USER PILL & BORDERLESS AI CANVAS)
+   ========================================================================== */
+.user-turn-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  width: 100%;
+  gap: 4px;
+}
+
+.user-pill {
+  background: var(--bg-user-pill);
+  color: var(--text-primary);
+  border-radius: 22px;
+  padding: 11px 18px;
+  max-width: min(82%, 580px);
+  font-size: 0.94rem;
+  line-height: 1.6;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.user-turn-actions {
+  opacity: 0;
+  transition: opacity 0.14s ease;
+}
+.user-turn-wrap:hover .user-turn-actions {
+  opacity: 1;
+}
+
+.user-edit-box {
+  width: 100%;
+  max-width: 640px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-strong);
+  border-radius: 18px;
+  padding: 10px 14px;
+}
+
+/* AI Turn: không đóng hộp, có Avatar tròn thanh lịch bên trái */
+.ai-turn-row {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 14px;
+  width: 100%;
+  min-width: 0;
+}
+
+.ai-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 9999px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.ai-content-col {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Thinking Pill kiểu ChatGPT o1 / Gemini Thinking */
+.thinking-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px;
+  border-radius: 9999px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-size: 0.76rem;
+  font-weight: 500;
+  cursor: pointer;
+  user-select: none;
+  width: fit-content;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+.thinking-pill:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.thinking-drawer {
+  border-left: 2px solid var(--border-strong);
+  padding: 6px 0 6px 14px;
+  margin: 2px 0 4px 8px;
+}
+
+/* Văn bản Markdown của AI */
+.answer-text {
+  line-height: 1.74;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+.answer-text p {
+  margin: 0 0 0.65rem 0;
+}
+.answer-text p:last-child {
+  margin-bottom: 0;
+}
+.answer-text code {
+  background: var(--code-bg);
+  color: var(--code-text);
+  border: 1px solid var(--code-border);
+  padding: 1px 6px;
+  border-radius: 6px;
+  font-size: 0.8em;
+  font-weight: 600;
+}
+.answer-text table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.7rem 0;
+  font-size: 0.86rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.answer-text th {
+  background: var(--bg-subtle);
+  color: var(--text-primary);
+  font-weight: 600;
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.answer-text td {
+  padding: 7px 10px;
+  border-bottom: 1px solid var(--border-subtle);
+  vertical-align: top;
+}
+.answer-text ul,
+.answer-text ol {
+  padding-left: 1.35rem;
+  margin: 0.4rem 0 0.7rem 0;
+}
+.answer-text li {
+  margin-bottom: 0.3rem;
+}
+.answer-text blockquote {
+  border-left: 3px solid var(--accent);
+  background: var(--bg-subtle);
+  margin: 0.5rem 0;
+  padding: 0.5rem 0.9rem;
+  color: var(--text-secondary);
+  border-radius: 0 8px 8px 0;
+}
+
+@keyframes cursorBlink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+.streaming-cursor::after {
+  content: "▍";
+  color: var(--accent);
+  margin-left: 2px;
+  animation: cursorBlink 0.9s infinite;
+}
+
+/* Source Pills (kiểu Perplexity / Gemini Grounding) */
+.source-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: 9999px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+.source-pill:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  color: var(--accent);
+}
+
+.sources-drawer {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  padding: 12px 14px;
+  margin-top: 4px;
+}
+
+/* --- PANEL NGUYÊN VĂN ĐIỀU LUẬT BÊN PHẢI (CANVAS DRAWER) --- */
+.legal-panel {
+  width: 400px;
+  height: 100dvh;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-surface);
+  border-left: 1px solid var(--border-subtle);
+  overflow: hidden;
+  transition: width 0.2s cubic-bezier(0.4, 0, 0.2, 1), transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 30;
+}
+
+.legal-panel.panel-closed {
+  width: 0;
+  border-left: none;
+}
+
+.legal-panel-header {
+  flex-shrink: 0;
+  height: 52px;
+  padding: 0 14px;
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legal-panel-body {
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 14px;
+}
+
+/* Navigation Pills & Shared Explorer Classes */
+.nav-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 12px;
+  border-radius: 9999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--text-secondary);
+  border: 1px solid transparent;
+  transition: all 0.15s ease;
+}
+.nav-pill:hover {
+  background: var(--bg-subtle);
+  color: var(--text-primary);
+}
+.nav-pill-active {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-color: var(--accent-border);
+}
+
+.provenance-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px;
+  width: 100%;
+}
+.provenance-cell {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  padding: 6px 9px;
+  color: var(--text-primary);
+}
+.legal-meta-card {
+  background: var(--bg-subtle) !important;
+  border: 1px solid var(--border-subtle) !important;
+  color: var(--text-primary) !important;
+  border-radius: 12px;
+}
+.theme-link {
+  color: var(--accent) !important;
+}
+.explorer-shell {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  background: var(--bg-app);
+}
+.explorer-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: row;
+  overflow: hidden;
+}
+.explorer-list-pane {
+  width: 340px;
+  flex-shrink: 0;
+  border-right: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  overflow-y: auto;
+  padding: 12px;
+}
+.explorer-detail-pane {
+  flex: 1;
+  min-width: 0;
+  overflow-y: auto;
+  padding: 16px 20px;
+}
+
+.citation-card {
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  background: var(--bg-surface);
+}
+.citation-excerpt {
+  background: var(--bg-subtle);
+  border-left: 3px solid var(--accent);
+  padding: 8px 12px;
+  border-radius: 0 6px 6px 0;
+  line-height: 1.65;
+}
+.clause-highlight {
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(16, 185, 129, 0.4);
+  border-left: 4px solid #10b981;
+  padding: 10px 12px;
+  border-radius: 8px;
+}
+.clause-normal {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes agentPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.55; }
+}
+.turn-animate {
+  animation: fadeInUp 0.18s ease-out;
+}
+.agent-pulse {
+  animation: agentPulse 1.6s ease-in-out infinite;
+}
+
+/* ==========================================================================
+   3. RESPONSIVE DESIGN
+   ========================================================================== */
+@media (max-width: 1400px) {
+  .sidebar,
+  .app-sidebar {
+    width: 256px;
+  }
+  .legal-panel {
+    width: 360px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .sidebar,
+  .app-sidebar {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 272px;
+    box-shadow: 6px 0 28px rgba(0, 0, 0, 0.22);
+  }
+  .sidebar.sidebar-closed,
+  .app-sidebar.sidebar-closed {
+    transform: translateX(-100%);
+    width: 272px;
+  }
+  .legal-panel {
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 360px;
+    max-width: 92vw;
+    box-shadow: -6px 0 28px rgba(0, 0, 0, 0.22);
+  }
+  .legal-panel.panel-closed {
+    transform: translateX(100%);
+    width: 360px;
+  }
+}
+
+@media (max-width: 900px) {
+  .explorer-body {
+    flex-direction: column;
+    overflow-y: auto;
+  }
+  .explorer-list-pane {
+    width: 100%;
+    max-height: 38dvh;
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  .explorer-detail-pane {
+    overflow-y: visible;
+  }
+}
+
+@media (max-width: 640px) {
+  .chat-messages {
+    padding: 12px 12px;
+  }
+  .chat-composer {
+    padding: 6px 10px 10px 10px;
+  }
+  .chat-header {
+    padding: 0 10px;
+  }
+  .app-sidebar {
+    width: 85vw;
+    max-width: 290px;
+  }
+  .legal-panel {
+    width: 100vw;
+    max-width: 100vw;
+  }
+  .user-pill {
+    max-width: 90%;
+  }
+}

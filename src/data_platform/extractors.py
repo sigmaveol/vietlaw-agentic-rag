@@ -1,3 +1,6 @@
+"""Bước 1 & 2 của Pipeline 10 bước: Lưu trữ nguyên bản dữ liệu thô & bóc tách đa định dạng (HTML, DOCX, PDF, MD, JSON)."""
+from __future__ import annotations
+
 import hashlib
 import io
 import json
@@ -10,6 +13,7 @@ from bs4 import BeautifulSoup
 
 SUPPORTED_EXTENSIONS: frozenset[str] = frozenset({".html", ".htm", ".docx", ".pdf", ".md", ".txt", ".json"})
 
+
 @dataclass(frozen=True)
 class ExtractedContent:
     """Kết quả bóc tách văn bản thô, giữ tách biệt bản lưu trữ gốc với chuỗi văn bản trích xuất."""
@@ -20,6 +24,7 @@ class ExtractedContent:
     tables: list[list[list[str]]] = field(default_factory=list)
     raw_archive_path: str | None = None
     metadata_hints: dict[str, Any] = field(default_factory=dict)
+
 
 def _archive_raw_bytes(raw_bytes: bytes, sha256_hex: str, filename: str, archive_dir: Path | str | None) -> str | None:
     """Lưu bản sao nguyên trạng bất biến của tài liệu gốc theo mã SHA-256 tách rời dữ liệu chế biến."""
@@ -32,6 +37,7 @@ def _archive_raw_bytes(raw_bytes: bytes, sha256_hex: str, filename: str, archive
     if not archive_file.exists():
         archive_file.write_bytes(raw_bytes)
     return archive_file.as_posix()
+
 
 def _table_to_markdown(rows: list[list[str]]) -> str:
     if not rows:
@@ -81,6 +87,7 @@ def _extract_html(raw_bytes: bytes) -> tuple[str, list[list[list[str]]], dict[st
     text = container.get_text()
     return text, tables, hints
 
+
 def _extract_docx(raw_bytes: bytes) -> tuple[str, list[list[list[str]]]]:
     from docx import Document
 
@@ -97,6 +104,7 @@ def _extract_docx(raw_bytes: bytes) -> tuple[str, list[list[list[str]]]]:
             tables.append(matrix)
             parts.append(_table_to_markdown(matrix))
     return "\n".join(parts), tables
+
 
 def _extract_pdf(raw_bytes: bytes) -> tuple[str, list[list[list[str]]]]:
     import pymupdf
@@ -120,6 +128,7 @@ def _extract_pdf(raw_bytes: bytes) -> tuple[str, list[list[list[str]]]]:
                 except Exception:
                     pass
     return "\n".join(parts), tables
+
 
 def _render_structured_json(payload: dict[str, Any]) -> tuple[str, dict[str, Any]]:
     """Đọc định dạng cây JSON có sẵn trong `data/structured/*.json` không làm rơi cấp Phần hay Điểm."""

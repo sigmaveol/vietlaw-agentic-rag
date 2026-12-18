@@ -11,8 +11,13 @@ import unicodedata
 from collections.abc import Mapping
 from dataclasses import dataclass
 
-from src.data_platform.cleaner import make_doc_id
 from src.domain.enums import RelationType
+
+
+def make_doc_id(*args, **kwargs) -> str:
+    from src.data_platform.cleaner import make_doc_id as _make_doc_id
+
+    return _make_doc_id(*args, **kwargs)
 
 _DOC_NUMBER_EXPR = r"([0-9]+(?:/[0-9]{4})?/[A-ZĐa-zđ0-9\-]+)"
 _PROVISION_REF_EXPR = (

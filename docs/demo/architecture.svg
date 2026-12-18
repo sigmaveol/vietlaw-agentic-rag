@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="760" viewBox="0 0 1360 760" role="img" aria-labelledby="title description">
+  <title id="title">Kiến trúc VietLaw Agentic-RAG</title>
+  <desc id="description">Luồng từ nguồn văn bản pháp luật qua pipeline dữ liệu, kho lưu trữ, tìm kiếm lai, tác tử kiểm chứng và API giao diện.</desc>
+  <defs>
+    <linearGradient id="header" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#142b62"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#7891b7"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #17243b; }
+      .title { fill: #fff; font-size: 30px; font-weight: 700; }
+      .subtitle { fill: #dce8ff; font-size: 16px; }
+      .card { fill: #fff; stroke: #d9e3f0; stroke-width: 1.5; }
+      .card-title { font-size: 18px; font-weight: 700; }
+      .copy { font-size: 14px; fill: #52627a; }
+      .tag-title { font-size: 16px; font-weight: 700; }
+      .tag-copy { font-size: 14px; fill: #52627a; }
+      .step { fill: #eaf1ff; }
+      .step-text { fill: #1d4ed8; font-size: 14px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect width="1360" height="760" fill="#f5f8fc"/>
+  <rect x="28" y="24" width="1304" height="112" rx="20" fill="url(#header)"/>
+  <text x="64" y="72" class="title">VietLaw Agentic-RAG</text>
+  <text x="64" y="105" class="subtitle">Từ văn bản pháp luật đến câu trả lời có căn cứ, đúng mốc hiệu lực</text>
+  <text x="1292" y="72" text-anchor="end" class="subtitle">DATA  ·  RETRIEVAL  ·  VERIFY</text>
+
+  <g>
+    <rect x="38" y="184" width="184" height="292" rx="16" class="card"/>
+    <circle cx="66" cy="216" r="16" class="step"/>
+    <text x="66" y="221" text-anchor="middle" class="step-text">01</text>
+    <text x="62" y="258" class="card-title">Nguồn văn bản</text>
+    <text x="62" y="294" class="copy">
+      <tspan x="62" dy="0">VBPL</tspan>
+      <tspan x="62" dy="25">Công báo</tspan>
+      <tspan x="62" dy="25">Pháp điển</tspan>
+      <tspan x="62" dy="25">File cục bộ</tspan>
+    </text>
+    <text x="62" y="438" class="copy">HTML · DOCX · PDF</text>
+
+    <rect x="250" y="184" width="184" height="292" rx="16" class="card"/>
+    <circle cx="278" cy="216" r="16" class="step"/>
+    <text x="278" y="221" text-anchor="middle" class="step-text">02</text>
+    <text x="274" y="258" class="card-title">Data pipeline</text>
+    <text x="274" y="294" class="copy">
+      <tspan x="274" dy="0">Bóc tách, chuẩn hóa</tspan>
+      <tspan x="274" dy="25">Phân loại lĩnh vực</tspan>
+      <tspan x="274" dy="25">Tách Chương / Điều</tspan>
+      <tspan x="274" dy="25">Kiểm định, khử trùng</tspan>
+    </text>
+    <text x="274" y="438" class="copy">Có lưu phiên bản</text>
+
+    <rect x="462" y="184" width="184" height="292" rx="16" class="card"/>
+    <circle cx="490" cy="216" r="16" class="step"/>
+    <text x="490" y="221" text-anchor="middle" class="step-text">03</text>
+    <text x="486" y="258" class="card-title">Kho pháp luật</text>
+    <text x="486" y="294" class="copy">
+      <tspan x="486" dy="0">SQLite / SQLAlchemy</tspan>
+      <tspan x="486" dy="25">Văn bản và phiên bản</tspan>
+      <tspan x="486" dy="25">Đơn vị Điều / Khoản</tspan>
+      <tspan x="486" dy="25">Quan hệ pháp lý</tspan>
+    </text>
+    <text x="486" y="438" class="copy">Metadata có nguồn gốc</text>
+
+    <rect x="674" y="184" width="184" height="292" rx="16" class="card"/>
+    <circle cx="702" cy="216" r="16" class="step"/>
+    <text x="702" y="221" text-anchor="middle" class="step-text">04</text>
+    <text x="698" y="258" class="card-title">Tìm kiếm lai</text>
+    <text x="698" y="294" class="copy">
+      <tspan x="698" dy="0">FTS5 / BM25</tspan>
+      <tspan x="698" dy="25">Dense · BGE-M3</tspan>
+      <tspan x="698" dy="25">ChromaDB</tspan>
+      <tspan x="698" dy="25">RRF + reranker</tspan>
+    </text>
+    <text x="698" y="438" class="copy">Lọc theo ngày sự việc</text>
+
+    <rect x="886" y="184" width="184" height="292" rx="16" class="card"/>
+    <circle cx="914" cy="216" r="16" class="step"/>
+    <text x="914" y="221" text-anchor="middle" class="step-text">05</text>
+    <text x="910" y="258" class="card-title">Agentic-RAG</text>
+    <text x="910" y="294" class="copy">
+      <tspan x="910" dy="0">Định tuyến câu hỏi</tspan>
+      <tspan x="910" dy="25">Truy xuất / tra cứu</tspan>
+      <tspan x="910" dy="25">Đánh giá bằng chứng</tspan>
+      <tspan x="910" dy="25">Sinh và kiểm chứng</tspan>
+    </text>
+    <text x="910" y="438" class="copy">LangGraph</text>
+
+    <rect x="1098" y="184" width="224" height="292" rx="16" class="card"/>
+    <circle cx="1126" cy="216" r="16" class="step"/>
+    <text x="1126" y="221" text-anchor="middle" class="step-text">06</text>
+    <text x="1122" y="258" class="card-title">Ứng dụng</text>
+    <text x="1122" y="294" class="copy">
+      <tspan x="1122" dy="0">FastAPI · REST / SSE</tspan>
+      <tspan x="1122" dy="25">NiceGUI · Trợ lý AI</tspan>
+      <tspan x="1122" dy="25">Kho văn bản</tspan>
+      <tspan x="1122" dy="25">Đồ thị tri thức</tspan>
+    </text>
+    <text x="1122" y="438" class="copy">Web app</text>
+  </g>
+
+  <g fill="none" stroke="#7891b7" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M225 330 H243"/>
+    <path d="M437 330 H455"/>
+    <path d="M649 330 H667"/>
+    <path d="M861 330 H879"/>
+    <path d="M1073 330 H1091"/>
+  </g>
+
+  <rect x="38" y="520" width="630" height="176" rx="18" fill="#fff" stroke="#cddcf1" stroke-width="1.5"/>
+  <rect x="38" y="520" width="8" height="176" rx="4" fill="#1d4ed8"/>
+  <text x="70" y="562" class="tag-title">Hiệu lực theo thời điểm</text>
+  <text x="70" y="600" class="tag-copy">Ngày hiệu lực ≤ ngày sự việc &lt; ngày hết hiệu lực</text>
+  <text x="70" y="632" class="tag-copy">Kết quả truy xuất được lọc theo mốc thời gian người dùng nêu.</text>
+  <text x="70" y="664" class="tag-copy">Văn bản hết hiệu lực vẫn có thể tra cứu cho tình huống lịch sử.</text>
+
+  <rect x="690" y="520" width="632" height="176" rx="18" fill="#fff" stroke="#cddcf1" stroke-width="1.5"/>
+  <rect x="690" y="520" width="8" height="176" rx="4" fill="#0f9f8f"/>
+  <text x="722" y="562" class="tag-title">Đồ thị tri thức và kiểm chứng trích dẫn</text>
+  <text x="722" y="600" class="tag-copy">Quan hệ sửa đổi, thay thế, bãi bỏ và hướng dẫn liên kết văn bản.</text>
+  <text x="722" y="632" class="tag-copy">Tác tử đối chiếu câu trả lời với các đoạn căn cứ đã truy xuất.</text>
+  <text x="722" y="664" class="tag-copy">Giao diện hiển thị nguồn để người dùng tự kiểm tra.</text>
+
+  <text x="680" y="733" text-anchor="middle" class="copy">Sơ đồ khái quát các thành phần trong repository; mô hình và nguồn dữ liệu cần được cấu hình khi triển khai.</text>
+</svg>

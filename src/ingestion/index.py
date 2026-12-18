@@ -42,15 +42,40 @@ def embedding_text(chunk):
     return f"{head}\n{chunk['content']}"
 
 
+def detect_inference_device() -> str:
+    """Tự động chọn `cuda` khi có GPU NVIDIA khả dụng (có thể ghi đè bằng biến `LEGAL_QA_DEVICE=cpu|cuda`)."""
+    forced = os.environ.get("LEGAL_QA_DEVICE", "").strip().lower()
+    if forced in {"cpu", "cuda"}:
+        return forced
+    try:
+        import torch
+
+        if torch.cuda.is_available():
+            return "cuda"
+    except Exception:
+        pass
+    return "cpu"
+
+
 def make_embedder(model=None):
-    """EMBED_MODEL=text-embedding-3-small dùng OpenAI; mặc định BGE-M3 chạy local."""
+    """EMBED_MODEL=text-embedding-3-small dùng OpenAI; mặc định BGE-M3 chạy local (ưu tiên GPU FP16 nếu có CUDA)."""
     model = model or os.environ.get("EMBED_MODEL", DEFAULT_MODEL)
     if model.startswith("text-embedding"):
         from openai import OpenAI
+
         client = OpenAI()
         return lambda texts: [d.embedding for d in client.embeddings.create(model=model, input=texts).data]
+    import torch
     from sentence_transformers import SentenceTransformer
-    st = SentenceTransformer(model)
+
+    device = detect_inference_device()
+    if device == "cuda":
+        try:
+            st = SentenceTransformer(model, device="cuda", model_kwargs={"torch_dtype": torch.float16})
+        except TypeError:
+            st = SentenceTransformer(model, device="cpu").half().to("cuda")
+    else:
+        st = SentenceTransformer(model, device="cpu")
     st.max_seq_length = MAX_SEQ_LEN
     return lambda texts: st.encode(texts, normalize_embeddings=True).tolist()
 

@@ -78,7 +78,7 @@ def should_skip_rerank(
     dense_ids: Sequence[str],
     fused: Sequence[tuple[str, float]],
     *,
-    min_score_ratio: float = 1.25,
+    min_score_ratio: float = 1.02,
 ) -> bool:
     """Kiểm tra điều kiện thoát sớm (RRF Consensus Early-Exit) để bỏ qua bước Cross-Encoder nặng trên CPU.
 
@@ -166,9 +166,24 @@ class FastReranker:
                 if onnx_fn is not None:
                     self._score_fn = onnx_fn
                     return self._score_fn
+            import torch
             from sentence_transformers import CrossEncoder
+            from src.ingestion.index import detect_inference_device
 
-            encoder = CrossEncoder(self.model, max_length=512)
+            device = detect_inference_device()
+            if device == "cuda":
+                try:
+                    encoder = CrossEncoder(
+                        self.model,
+                        max_length=512,
+                        device="cuda",
+                        model_kwargs={"torch_dtype": torch.float16},
+                    )
+                except TypeError:
+                    encoder = CrossEncoder(self.model, max_length=512, device="cpu")
+                    encoder.model = encoder.model.half().to("cuda")
+            else:
+                encoder = CrossEncoder(self.model, max_length=512, device="cpu")
             self._score_fn = lambda q, ts: [float(s) for s in encoder.predict([(q, t) for t in ts])]
             return self._score_fn
 

@@ -13,6 +13,7 @@ from src.data_platform.structure_parser import DirectLegalStructureParser, build
 from src.data_platform.validator import ValidationGate, ValidationReport
 from src.domain.enums import DocumentGroup, PipelineStage, RelationType, ValidityStatus
 from src.nlp.classifier import ClassificationResult, LegalDocumentClassifier
+from src.nlp.relation_extractor import LegalRelationExtractor
 from src.nlp.validity_engine import ValidityAssessment, ValidityEngine
 from src.storage.repositories import (
     ChunkRecord,
@@ -77,6 +78,35 @@ class PipelineRunResult:
     validation: ValidationReport
     detected_relations: list[dict[str, str]] = field(default_factory=list)
     chunks: list[ChunkRecord] = field(default_factory=list)
+
+
+_PROVISION_SUFFIX_RE = re.compile(
+    r"_Dieu(?P<article>[^_]+)(?:_Khoan(?P<clause>[^_]+))?(?:_Diem(?P<point>[^_]+))?$",
+    re.IGNORECASE,
+)
+
+
+def _resolve_existing_unit_id(repo: LegalRepository, doc_id: str, candidate_unit_id: str) -> str | None:
+    """Phân giải `unit_id` thực tế trong CSDL (hỗ trợ cả mã v1 `DOC_DieuN` lẫn mã phiên bản v2 `DOC_VER_DieuN`)."""
+    direct = repo.get_unit(candidate_unit_id)
+    if direct is not None:
+        return direct.unit_id
+    m = _PROVISION_SUFFIX_RE.search(candidate_unit_id or "")
+    if not m:
+        return None
+    art_unit = repo.get_unit_by_article(doc_id, m.group("article"))
+    if art_unit is None:
+        return None
+    uid = art_unit.unit_id
+    if m.group("clause"):
+        clause_uid = f"{uid}_Khoan{m.group('clause')}"
+        if m.group("point"):
+            point_uid = f"{clause_uid}_Diem{m.group('point')}"
+            if repo.get_unit(point_uid) is not None:
+                return point_uid
+        if repo.get_unit(clause_uid) is not None:
+            return clause_uid
+    return uid
 
 
 def detect_basic_relations(cleaned_text: str) -> list[dict[str, str]]:
@@ -176,9 +206,62 @@ class LegalDataPipeline:
         doc_group = DocumentGroup(overrides["doc_group"]) if "doc_group" in overrides else classification.doc_group
         doc_type = overrides.get("doc_type") or classification.doc_type
 
-        # Bước 7 (Pha kiểm tra khử trùng sớm) & Bước 8: Phát hiện quan hệ & đánh giá hiệu lực 7 trạng thái
-        detected_rels = list(explicit_relations) + detect_basic_relations(cleaned_text)
-        incoming_for_eval = [r for r in explicit_relations if r.get("target_doc_id") == resolved_doc_id]
+        # Bước 7 (Pha kiểm tra khử trùng sớm) & Bước 8: Phát hiện 10 loại quan hệ Đồ thị Tri thức & đánh giá hiệu lực
+        catalog_docs = self.repository.list_documents()
+        dynamic_aliases: dict[str, str] = {}
+        num_to_doc_id: dict[str, str] = {}
+        for cdoc in catalog_docs:
+            if cdoc.official_number:
+                dynamic_aliases[cdoc.official_number] = cdoc.doc_id
+                num_to_doc_id[cdoc.official_number.strip().upper()] = cdoc.doc_id
+            if cdoc.title:
+                dynamic_aliases[cdoc.title] = cdoc.doc_id
+
+        rel_extractor = LegalRelationExtractor(catalog_aliases=dynamic_aliases)
+        rel_result = rel_extractor.extract(
+            cleaned_text,
+            source_doc_id=resolved_doc_id,
+            effective_date=effective_date,
+        )
+
+        raw_rels: list[dict[str, Any]] = list(explicit_relations) + detect_basic_relations(cleaned_text)
+        for drel in rel_result.document_relations:
+            raw_rels.append(
+                {
+                    "source_doc_id": drel.source_doc_id,
+                    "target_doc_id": drel.target_doc_id,
+                    "relation_type": drel.relation_type.value,
+                    "target_official_number": drel.target_official_number,
+                    "evidence_text": drel.evidence_text,
+                    "confidence": drel.confidence,
+                }
+            )
+
+        detected_rels: list[dict[str, str]] = []
+        seen_rel_keys: set[tuple[str, str, str]] = set()
+        for r in raw_rels:
+            off_n = str(r.get("target_official_number") or "").strip()
+            mapped_tgt = num_to_doc_id.get(off_n.upper()) if off_n else None
+            src_id = str(r.get("source_doc_id") or resolved_doc_id)
+            tgt_id = str(mapped_tgt or r.get("target_doc_id") or "")
+            rtype = str(r.get("relation_type") or "")
+            if not tgt_id or not rtype:
+                continue
+            rkey = (src_id, tgt_id, rtype)
+            if rkey in seen_rel_keys:
+                continue
+            seen_rel_keys.add(rkey)
+            detected_rels.append(
+                {
+                    "source_doc_id": src_id,
+                    "target_doc_id": tgt_id,
+                    "relation_type": rtype,
+                    "target_official_number": off_n,
+                    "evidence_text": str(r.get("evidence_text") or "")[:240],
+                }
+            )
+
+        incoming_for_eval = [r for r in detected_rels if r.get("target_doc_id") == resolved_doc_id]
         validity = self.validity_engine.evaluate_document_validity(
             {
                 "doc_id": resolved_doc_id,
@@ -333,7 +416,7 @@ class LegalDataPipeline:
             chunks=chunks,
         )
 
-        # Ghi nhận các cạnh quan hệ tới văn bản đích đã tồn tại trong kho
+        # Ghi nhận các cạnh Đồ thị Tri thức cấp Văn bản & cấp Điều/Khoản tới các nút đã tồn tại trong kho
         for rel in detected_rels:
             tgt_id = rel.get("target_doc_id")
             src_id = rel.get("source_doc_id", resolved_doc_id)
@@ -345,7 +428,21 @@ class LegalDataPipeline:
                         relation_type=RelationType(rel["relation_type"]),
                         effective_date=effective_date,
                         description=rel.get("evidence_text"),
+                        evidence_text=rel.get("evidence_text"),
                     )
+
+        for prel in rel_result.provision_relations:
+            src_uid = _resolve_existing_unit_id(self.repository, prel.source_doc_id, prel.source_unit_id)
+            tgt_uid = _resolve_existing_unit_id(self.repository, prel.target_doc_id, prel.target_unit_id)
+            if src_uid and tgt_uid and src_uid != tgt_uid:
+                self.repository.add_provision_relation(
+                    source_unit_id=src_uid,
+                    target_unit_id=tgt_uid,
+                    relation_type=prel.relation_type,
+                    effective_date=prel.effective_date,
+                    evidence_text=prel.evidence_text,
+                    confidence=prel.confidence,
+                )
 
         return PipelineRunResult(
             doc_id=resolved_doc_id,

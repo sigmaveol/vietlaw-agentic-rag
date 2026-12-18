@@ -1,0 +1,33 @@
+{
+  "portal_name": "local_directory",
+  "updated_at": "2026-12-16T07:05:31+00:00",
+  "total_discovered": 1,
+  "items": [
+    {
+      "portal_name": "local_directory",
+      "item_id": "nd145_2020",
+      "title": "nd145_2020",
+      "detail_url": "D:/workspace/vn-legal-qa/data/sync_inbox/nd145_2020.txt",
+      "official_number": "145/2020/NĐ-CP",
+      "attributes_url": null,
+      "diagram_url": null,
+      "download_url": null,
+      "issued_date": null,
+      "effective_date": "2021-02-01",
+      "expiry_date": null,
+      "source_status": "",
+      "raw_doc_type": "",
+      "issuing_authority": "",
+      "lastmod": null,
+      "query_keyword": "",
+      "discovered_at": "2026-12-14T04:35:21+00:00",
+      "expected_doc_id": "ND_CP_2020_145",
+      "screening_status": "SKIPPED_ALREADY_INDEXED",
+      "matched_domains": [],
+      "matched_topics": [],
+      "predicted_doc_group": "",
+      "screening_score": 0.0,
+      "screening_reason": "Văn bản đã tồn tại trong CSDL quan hệ."
+    }
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "portal_name": "anle.toaan.gov.vn",
+  "updated_at": "2026-12-15T20:56:30+00:00",
+  "accepted_count": 13,
+  "items": [
+    {
+      "portal_name": "anle.toaan.gov.vn",
+      "item_id": "TAND381565",
+      "title": "Bản án số 143/2025/DS-PT ngày 24/11/2025 của TPT TANDTC tại Đà Nẵng: Tranh chấp chia di sản thừa kế, chia tài sản chung sau ly hôn, huỷ quyết định cá biệt",
+      "detail_url": "http://anle.toaan.gov.vn/webcenter/portal/anle/chitietnguonanle?dDocName=TAND381565",
+      "official_number": "Bản án số 143/2025/DS-PT",
+      "attributes_url": null,
+      "diagram_url": null,
+      "download_url": null,
+      "issued_date": null,
+      "effective_date": null,
+      "expiry_date": null,
+      "source_status": "",
+      "raw_doc_type": "Án lệ / Bản án",
+      "issuing_authority": "Tòa án nhân dân tối cao",
+      "lastmod": null,
+      "query_keyword": "",
+      "discovered_at": "2026-12-15T20:56:24+00:00",
+      "expected_doc_id": "BAN_AN_SO_143_2025_DS_PT",
+      "screening_status": "ACCEPTED",
+      "matched_domains": [
+        "CIVIL_LAW"
+      ],
+      "matched_topics": [
+        "INHERITANCE",
+        "PROPERTY"
+      ],
+      "predicted_doc_group": "TAI_LIEU_THAM_KHAO",
+      "screening_score": 1.0868,
+      "screening_reason": "Khớp lĩnh vực CIVIL_LAW (điểm sàng lọc=1.09)."
+    },
+    {
+      "portal_name": "anle.toaan.gov.vn",
+      "item_id": "TAND381708",
+      "title": "Bản án số 664/2025/DS-PT ngày 10/12/2025 của TPT TANDTC tại tp Hồ Chí Minh: Tranh chấp quyền sử dụng đất và thừa kế quyền sử dụng đất",
+      "detail_url": "http://anle.toaan.gov.vn/webcenter/portal/anle/chitietnguonanle?dDocName=TAND381708",
+      "official_number": "Bản án số 664/2025/DS-PT",
+      "attributes_url": null,
+      "diagram_url": null,
+      "download_url": null,
+      "issued_date": null,
+      "effective_date": null,
+      "expiry_date": null,
+      "source_status": "",
+      "raw_doc_type": "Án lệ / Bản án",
+      "issuing_authority": "Tòa án nhân dân tối cao",
+      "lastmod": null,
+      "query_keyword": "",
+      "discovered_at": "2026-12-15T20:56:24+00:00",
+      "expected_doc_id": "BAN_AN_SO_664_2025_DS_PT",
+      "screening_status": "ACCEPTED",
+      "matched_domains": [
+        "CIVIL_LAW"
+      ],
+      "matched_topics": [
+        "PROPERTY",
+        "INHERITANCE"
+      ],
+      "predicted_doc_group": "TAI_LIEU_THAM_KHAO",
+      "screening_score": 1.0674,
+      "screening_reason": "Khớp lĩnh vực CIVIL_LAW (điểm sàng lọc=1.07)."
+    },
+    {
+      "portal_name": "anle.toaan.gov.vn",
+      "item_id": "TAND381701",
+      "title": "Bản án số 640/2025/DS-PT ngày 27/11/2025 của TPT TANDTC tại tp Hồ Chí Minh: Tranh chấp thừa kế tài sản",
+      "detail_url": "http://anle.toaan.gov.vn/webcenter/portal/anle/chitietnguonanle?dDocName=TAND381701",
+      "official_number": "Bản án số 640/2025/DS-PT",
+      "attributes_url": null,
+      "diagram_url": null,
+      "download_url": null,
+      "issued_date": null,
+      "effective_date": null,
+      "expiry_date": null,
+      "source_status": "",
+      "raw_doc_type": "Án lệ / Bản án",
+      "issuing_authority": "Tòa án nhân dân tối cao",
+      "lastmod": null,
+      "query_keyword": "",
+      "discovered_at": "2026-12-15T20:56:24+00:00",
+      "expected_doc_id": "BAN_AN_SO_640_2025_DS_PT",
+      "screening_status": "ACCEPTED",
+      "matched_domains": [
+        "CIVIL_LAW"
+      ],
+      "matched_topics": [
+        "INHERITANCE",
+        "PROPERTY"
+      ],
+      "predicted_doc_group": "TAI_LIEU_THAM_KHAO",
+      "screening_score": 0.9722,
+      "screening_reason": "Khớp lĩnh vực CIVIL_LAW (điểm sàng lọc=0.97)."
+    },
+    {
+      "portal_name": "anle.toaan.gov.vn",
+      "item_id": "TAND381124",
+      "title": "DỰ THẢO ÁN LỆ SỐ 35/2026: Về việc định tội danh xâm phạm quyền sở hữu công nghiệp",
+      "detail_url": "http://anle.toaan.gov.vn/webcenter/portal/anle/chitietanleduthao?dDocName=TAND381124",
+      "official_number": "",
+      "attributes_url": null,
+      "diagram_url": null,
+      "download_url": null,
+      "issued_date": null,
+      "effective_date": null,
+      "expiry_date": null,
+      "source_status": "",
+      "raw_doc_type": "Án lệ / Bản án",
+      "issuing_authority": "Tòa án nhân dân tối cao",
+      "lastmod": null,
+      "query_keyword": "",
+      "discovered_at": "2026-12-15T20:56:24+00:00",
+      "expected_doc_id": "ANLE_TAND381124",
+      "screening_status": "ACCEPTED",
+      "matched_domains": [
+        "CIVIL_LAW"
+      ],
+      "matched_topics": [
+        "PROPERTY",
+        "CIVIL_GENERAL"
+      ],
+      "predicted_doc_group": "TAI_LIEU_THAM_KHAO",
+      "screening_score": 0.9555,
+      "screening_reason": "Khớp lĩnh vực CIVIL_LAW (điểm sàng lọc=0.96)."
+    },
+    {
+      "portal_name": "anle.toaan.gov.vn",
+      "item_id": "TAND377357",
+      "title": "85/2026/AL: Về việc tham gia tố tụng của doanh nghiệp bảo hiểm thành viên theo hợp đồng nguyên tắc đồng bảo hiểm",
+      "detail_url": "http://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND377357",
+      "official_number": "",
+      "attributes_url": null,
+      "diagram_url": null,
+      "download_url": null,
+      "issued_date": null,
+      "effective_date": null,
+      "expiry_date": null,
+      "source_status": "",
+      "raw_doc_type": "Án lệ / Bản án",
+      "issuing_authority": "Tòa án nhân dân tối cao",
+      "lastmod": null,
+      "query_keyword": "",
+      "discovered_at": "2026-12-15T20:56:24+00:00",
+      "expected_doc_id": "ANLE_TAND377357",
+      "screening_status": "ACCEPTED",
+      "matched_domains": [
+        "ENTERPRISE_LAW"
+      ],
+      "matched_topics": [
+        "ENTERPRISE_GENERAL"
+      ],
+      "predicted_doc_group": "TAI_LIEU_THAM_KHAO",
+      "screening_score": 0.8958,
+      "screening_reason": "Khớp lĩnh vực ENTERPRISE_LAW (điểm sàng lọc=0.90)."
+    },
+    {
+      "portal_name": "anle.toaan.gov.vn",
+      "item_id": "TAND381703",
+      "title": "Bản án số 646/2025/DS-PT ngày 03/12/2025 của TPT TANDTC tại tp Hồ Chí Minh: Tranh chấp hợp đồng ủy quyền",
+      "detail_url": "http://anle.toaan.gov.vn/webcenter/portal/anle/chitietnguonanle?dDocName=TAND381703",
+      "official_number": "Bản án số 646/2025/DS-PT",
+      "attributes_url": null,
+      "diagram_url": null,
+      "download_url": null,
+      "issued_date": null,
+      "effective_date": null,
+      "expiry_date": null,
+      "source_status": "",
+      "raw_doc_type": "Án lệ / Bản án",
+      "issuing_authority": "Tòa án nhân dân tối cao",
+      "lastmod": null,
+      "query_keyword": "",
+      "discovered_at": "2026-12-15T20:56:24+00:00",
+      "expected_doc_id": "BAN_AN_SO_646_2025_DS_PT",
+      "screening_status": "ACCEPTED",
+      "matched_domains": [
+        "CIVIL_LAW"
+      ],
+      "matched_topics": [
+        "CONTRACT"
+      ],
+      "predicted_doc_group": "TAI_LIEU_THAM_KHAO",
+      "screening_score": 0.8228,
+      "screening_reason": "Khớp lĩnh vực CIVIL_LAW (điểm sàng lọc=0.82)."
+    },
+    {
+      "portal_name": "anle.toaan.gov.vn",
+      "item_id": "TAND377305",
+      "title": "84/2026/AL: Về chấm dứt việc nuôi con nuôi là người chưa thành niên khi người nhận con nuôi là người độc thân chết",
+      "detail_url": "http://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND377305",
+      "official_number": "",
+      "attributes_url": null,
+      "diagram_url": null,
+      "download_url": null,
+      "issued_date": null,
+      "effective_date": null,
+      "expiry_date": null,
+      "source_status": "",
+      "raw_doc_type": "Án lệ / Bản án",
+      "issuing_authority": "Tòa án nhân dân tối cao",
+      "lastmod": null,
+      "query_keyword": "",
+      "discovered_at": "2026-12-15T20:56:24+00:00",
+      "expected_doc_id": "ANLE_TAND377305",
+      "screening_status": "ACCEPTED",
+      "matched_domains": [
+        "CIVIL_LAW"
+      ],
+      "matched_topics": [
+        "PERSON"
+      ],
+      "predicted_doc_group": "TAI_LIEU_THAM_KHAO",
+      "screening_score": 0.7028,
+      "screening_reason": "Khớp lĩnh vực CIVIL_LAW (điểm sàng lọc=0.70)."
+    },
+    {
+      "portal_name": "anle.toaan.gov.vn",
+      "item_id": "TAND377340",
+      "title": "90/2026/AL: Về thẩm quyền hủy giấy chứng nhận quyền sử dụng đất của Tòa án",
+      "detail_url": "http://anle.toaan.gov.vn/webcenter/portal/anle/chitietanle?dDocName=TAND377340",
+      "official_number": "",
+      "attributes_url": null,
+      "diagram_url": null,
+      "download_url": null,
+      "issued_date": null,
+      "effective_date": null,
+      "expiry_date": null,
+      "source_status": "",
+      "raw_doc_type": "Án lệ / Bản án",
+      "issuing_authority": "Tòa án nhân dân tối cao",
+      "lastmod": null,
+      "query_keyword": "",
+      "discovered_at": "2026-12-15T20:56:24+00:00",
+      "expected_doc_id": "ANLE_TAND377340",
+      "screening_status": "ACCEPTED",
+      "matched_domains": [
+        "CIVIL_LAW"
+      ],
+      "matched_topics": [
+        "PROPERTY"
+      ],
+      "predicted_doc_group": "TAI_LIEU_THAM_KHAO",
+      "screening_score": 0.6145,
+      "screening_reason": "Khớp lĩnh vực CIVIL_LAW (điểm sàng lọc=0.61)."
+    },
+    {
+      "portal_name": "anle.toaan.gov.vn",
+      "item_id": "TAND014820",
+      "title": "Quy trình lựa chọn, công bố và áp dụng án lệ",
+      "detail_url": "https://anle.toaan.gov.vn/webcenter/portal/anle/gioithieu?dDocName=TAND014820",
+      "official_number": "",
+      "attributes_url": null,
+      "diagram_url": null,
+      "download_url": null,
+      "issued_date": null,
+      "effective_date": null,
+      "expiry_date": null,
+      "source_status": "",
+      "raw_doc_type": "Án lệ / Bản án",
+      "issuing_authority": "Tòa án nhân dân tối cao",
+      "lastmod": null,
+      "query_keyword": "",
+      "discovered_at": "2026-12-15T20:56:24+00:00",
+      "expected_doc_id": "ANLE_TAND014820",
+      "screening_status": "ACCEPTED",
+      "matched_domains": [
+        "CIVIL_LAW"
+      ],
+      "matched_topics": [
+        "CIVIL_GENERAL"
+      ],
+      "predicted_doc_group": "TAI_LIEU_THAM_KHAO",
+      "screening_score": 0.5001,
+      "screening_reason": "Khớp lĩnh vực CIVIL_LAW (điểm sàng lọc=0.50)."
+    },
+    {
+      "portal_name": "anle.toaan.gov.vn",
+      "item_id": "TAND381128",
+      "title": "DỰ THẢO ÁN LỆ SỐ 42/2026: Về xác định tội danh gây rối trật tự công cộng",
+      "detail_url": "http://anle.toaan.gov.vn/webcenter/portal/anle/chitietanleduthao?dDocName=TAND381128",
+      "official_number": "",
+      "attributes_url": null,
+      "diagram_url": null,
+      "download_url": null,
+      "issued_date": null,
+      "effective_date": null,
+      "expiry_date": null,
+      "source_status": "",
+      "raw_doc_type": "Án lệ / Bản án",
+      "issuing_authority": "Tòa án nhân dân tối cao",
+      "lastmod": null,
+      "query_keyword": "",
+      "discovered_at": "2026-12-15T20:56:24+00:00",
+      "expected_doc_id": "ANLE_TAND381128",
+      "screening_status": "ACCEPTED",
+      "matched_domains": [
+        "CIVIL_LAW"
+      ],
+      "matched_topics": [
+        "CIVIL_GENERAL"
+      ],
+      "predicted_doc_group": "TAI_LIEU_THAM_KHAO",
+      "screening_score": 0.5001,
+      "screening_reason": "Khớp lĩnh vực CIVIL_LAW (điểm sàng lọc=0.50)."
+    },
+    {
+      "portal_name": "anle.toaan.gov.vn",
+      "item_id": "TAND381126",
+      "title": "DỰ THẢO ÁN LỆ SỐ 40/2026: Về việc xác định tư cách tham gia tố tụng của chủ sở hữu nhãn hiệu bị xâm phạm trong vụ án hình sự",
+      "detail_url": "http://anle.toaan.gov.vn/webcenter/portal/anle/chitietanleduthao?dDocName=TAND381126",
+      "official_number": "",
+      "attributes_url": null,
+      "diagram_url": null,
+      "download_url": null,
+      "issued_date": null,
+      "effective_date": null,
+      "expiry_date": null,
+      "source_status": "",
+      "raw_doc_type": "Án lệ / Bản án",
+      "issuing_authority": "Tòa án nhân dân tối cao",
+      "lastmod": null,
+      "query_keyword": "",
+      "discovered_at": "2026-12-15T20:56:24+00:00",
+      "expected_doc_id": "ANLE_TAND381126",
+      "screening_status": "ACCEPTED",
+      "matched_domains": [
+        "CIVIL_LAW"
+      ],
+      "matched_topics": [
+        "CIVIL_GENERAL"
+      ],
+      "predicted_doc_group": "TAI_LIEU_THAM_KHAO",
+      "screening_score": 0.5001,
+      "screening_reason": "Khớp lĩnh vực CIVIL_LAW (điểm sàng lọc=0.50)."
+    },
+    {
+      "portal_name": "anle.toaan.gov.vn",
+      "item_id": "TAND381127",
+      "title": "DỰ THẢO ÁN LỆ SỐ 41/2026: Về việc xác định tỷ lệ phần trăm thương tích trong trường hợp việc giám định được thực hiện nhiều lần",
+      "detail_url": "http://anle.toaan.gov.vn/webcenter/portal/anle/chitietanleduthao?dDocName=TAND381127",
+      "official_number": "",
+      "attributes_url": null,
+      "diagram_url": null,
+      "download_url": null,
+      "issued_date": null,
+      "effective_date": null,
+      "expiry_date": null,
+      "source_status": "",
+      "raw_doc_type": "Án lệ / Bản án",
+      "issuing_authority": "Tòa án nhân dân tối cao",
+      "lastmod": null,
+      "query_keyword": "",
+      "discovered_at": "2026-12-15T20:56:24+00:00",
+      "expected_doc_id": "ANLE_TAND381127",
+      "screening_status": "ACCEPTED",
+      "matched_domains": [
+        "CIVIL_LAW"
+      ],
+      "matched_topics": [
+        "CIVIL_GENERAL"
+      ],
+      "predicted_doc_group": "TAI_LIEU_THAM_KHAO",
+      "screening_score": 0.5001,
+      "screening_reason": "Khớp lĩnh vực CIVIL_LAW (điểm sàng lọc=0.50)."
+    },
+    {
+      "portal_name": "anle.toaan.gov.vn",
+      "item_id": "TAND381125",
+      "title": "DỰ THẢO ÁN LỆ SỐ 39/2026: Về tội sản xuất, buôn bán hàng giả là thuốc chữa bệnh, thuốc phòng bệnh",
+      "detail_url": "http://anle.toaan.gov.vn/webcenter/portal/anle/chitietanleduthao?dDocName=TAND381125",
+      "official_number": "",
+      "attributes_url": null,
+      "diagram_url": null,
+      "download_url": null,
+      "issued_date": null,
+      "effective_date": null,
+      "expiry_date": null,
+      "source_status": "",
+      "raw_doc_type": "Án lệ / Bản án",
+      "issuing_authority": "Tòa án nhân dân tối cao",
+      "lastmod": null,
+      "query_keyword": "",
+      "discovered_at": "2026-12-15T20:56:24+00:00",
+      "expected_doc_id": "ANLE_TAND381125",
+      "screening_status": "ACCEPTED",
+      "matched_domains": [
+        "CIVIL_LAW"
+      ],
+      "matched_topics": [
+        "CIVIL_GENERAL"
+      ],
+      "predicted_doc_group": "TAI_LIEU_THAM_KHAO",
+      "screening_score": 0.5001,
+      "screening_reason": "Khớp lĩnh vực CIVIL_LAW (điểm sàng lọc=0.50)."
+    }
+  ]
+}

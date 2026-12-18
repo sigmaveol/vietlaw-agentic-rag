@@ -47,15 +47,13 @@ def is_valid_at(chunk, date=None, *, today=None):
     if date == ANY_DATE:
         return True
     ref = _resolve_today(today) if date is None else check_date(date)
-    # có thể xóa để đồng bộ với Chroma, 
-    # nhưng giữ lại để lọc nhanh trên BM25 Python (không cần truy vấn cơ sở dữ liệu)
     if date is None:
         raw_status = chunk.get("validity_status") or chunk.get("status")
         if isinstance(raw_status, str):
             norm_status = raw_status.strip()
             if norm_status in _INVALID_STATUSES or norm_status.upper() in _INVALID_STATUSES:
                 return False
-    eff = chunk.get("effective_date")
+    eff = chunk["effective_date"]
     if not eff:
         return False
     expiry = chunk.get("expiry_date")

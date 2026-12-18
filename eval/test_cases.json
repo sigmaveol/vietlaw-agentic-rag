@@ -1,0 +1,2749 @@
+[
+ {
+  "id": "Z_0505153d",
+  "question": "Thành viên chưa góp đủ vốn đã cam kết thì công ty TNHH đăng ký thay đổi vốn điều lệ thời hạn bao lâu?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu47"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_06847bf5",
+  "question": "Người hứa thưởng có quyền rút lại tuyên bố hứa thưởng của mình trước đó không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu571"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_08683040",
+  "question": "Không thỏa thuận về bồi thường thiệt hại có được bồi thường không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu418"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_0d0c6088",
+  "question": "Không trả lời tin nhắn, nhà mạng thu tiền dịch vụ có đúng không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu393"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_0fe77a5f",
+  "question": "Có được xem là tài sản đối với bất động sản không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu105"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_14ea607c",
+  "question": "Chủ DNTN ở tù thì sẽ giải quyết công việc tại doanh nghiệp thế nào?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu193"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_19de583c",
+  "question": "Thoát nước mưa qua nhà người khác có được không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu250"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_1a3e6f35",
+  "question": "Người bị bị tuyên bố chết quay về có được đòi tài sản đã chia rồi không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu73"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_1a6404b7",
+  "question": "Có phải bồi thường khi gây tai nạn giao thông mà không phải lỗi của mình?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu584",
+   "BLDS2015_Dieu585"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_20565ebe",
+  "question": "Sổ đăng ký thành viên của công ty TNHH có nhất thiết phải là bản giấy không?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu48"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_205f301f",
+  "question": "Doanh nghiệp tư nhân thì có được giảm vốn hoạt động hay không?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu189"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_212e7377",
+  "question": "Bố mẹ được phép bán đất đứng tên con khi con 16 tuổi không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu21"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_23ffe4b4",
+  "question": "Ủy quyền lại có cần sự đồng ý của bên ủy quyền không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu564"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_254185cd",
+  "question": "Khi hợp đồng chưa đến hạn thực hiện mà đơn phương chấm dứt hợp đồng có bị bồi thường không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu428"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_28f3004c",
+  "question": "Nội dung của di chúc thì có được viết tắt không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu631"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_2b8f3450",
+  "question": "Bên vay có quyền đòi lại tiền trước thời hạn trả không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu470"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_2ba3c2f3",
+  "question": "Cha mẹ có được đòi lại nhà cửa khi đã tặng cho con?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu462"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_3232696a",
+  "question": "Có thể yêu cầu tòa án chưa chia di sản thừa kế trong thời gian bao lâu?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu661"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_3587f191",
+  "question": "Di chúc gồm nhiều trang thì có bắt buộc mỗi trang phải có chữ ký không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu631"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_3bfabe6b",
+  "question": "Chi phí xếp, dỡ tài sản lên phương tiện vận chuyển do bên nào chịu?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu532"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_40cab1ef",
+  "question": "Được tặng cho phần vốn góp công ty TNHH thì người được tặng cho có trở thành thành viên công ty không?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu651",
+   "LDN2020_Dieu53"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_4285798b",
+  "question": "Nhặt được tiền nhưng không biết địa chỉ của người đánh rơi thì phải làm gì?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu230"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_4414bd7c",
+  "question": "Mức bồi thường bù đắp tổn thất về tinh thần tối đa là bao nhiêu?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu590"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_44c0dfe0",
+  "question": "Công ty thông báo việc tạm ngừng kinh doanh cho cơ quan đăng ký kinh doanh trước 7 ngày làm việc có được không?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu206"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_4824d7b0",
+  "question": "Thời điểm chịu rủi ro của hai bên khi thực hiện mua bán hàng hóa được quy định như thế nào?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu441"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_4a731fd1",
+  "question": "Không được công chứng chữ ký thì di chúc miệng được lập ra có hợp pháp không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu630"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_50541f81",
+  "question": "Nhà hàng xóm xây dựng gây mất vệ sinh xung quanh có nhờ chính quyền can thiệp được không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu174"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_52d6f01d",
+  "question": "Phạt cọc gấp đôi thì có đúng quy định pháp luật?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu328"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_54cf2a48",
+  "question": "Hưởng di sản thừa kế có phải trả nợ thay cho người để di sản không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu615"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_56373199",
+  "question": "Người nhận cầm cố có được cho thuê tài sản cầm cố không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu314"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_57aadc7a",
+  "question": "Vợ chồng tôi là dân tộc Kinh và Hà Nhỉ thì con thuộc dân tộc nào?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu29"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_5a78e1ef",
+  "question": "Nếu không có thỏa thuận trong giấy ủy quyền thì thời hạn đại diện là bao lâu?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu563"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_5d1f8cae",
+  "question": "Mái tôn bay qua nhà hàng xóm gây hư hại, có phải bồi thường?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu584"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_60b3d475",
+  "question": "Thành viên hợp danh được chuyển phần vốn góp của mình cho người khác không?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu180"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_655558e2",
+  "question": "Người có năng lực hành vi dân sự đầy đủ có thể có người giám hộ không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu48"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_67c0014a",
+  "question": "Phần vốn cam kết góp có được xem là vốn điều lệ không?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu47"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_6b815a5b",
+  "question": "Thành viên hợp danh thì có được làm chủ doanh nghiệp không?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu180"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_6f9703de",
+  "question": "Không thực hiện hợp đồng có bị mất tiền cọc không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu328"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_7175ea1d",
+  "question": "Đến thời hạn không nhận đủ tiền thì có quyền đòi lại nhà đã bán không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu332"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_718e7288",
+  "question": "Có thể yêu cầu Tòa án chưa thực hiện việc chia di sản không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu661"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_748de634",
+  "question": "Bên mua không có mặt để nhận hàng, bên bán có được bán cho người khác không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu355"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_76a9074f",
+  "question": "Con riêng được nhận di sản thừa kế từ cha dượng không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu654"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_7843cb0b",
+  "question": "Tên địa điểm kinh doanh bắt buộc phải có cụm từ “Địa điểm kinh doanh” không?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu40"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_798c4c5e",
+  "question": "Công ty vay tiền của cá nhân với lãi suất 0% có được không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu463"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_7a8d1224",
+  "question": "Có được rút lại hứa thưởng không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu571"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_7ae82e65",
+  "question": "Người lập di chúc được thay đổi việc lập di chúc bao nhiêu lần?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu640"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_7b559e46",
+  "question": "Khi không thỏa thuận thời hạn ủy quyền thì hợp đồng ủy quyền khi nào hết hạn?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu563"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_7bde0a9a",
+  "question": "Trong điều lệ Công ty Cổ phần có quy định quyền nghĩa vụ của một người đại diện theo pháp luật không?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu12"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_7c95f6ee",
+  "question": "Làm công trừ nợ được không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu286"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_7de31f0b",
+  "question": "Có phải bồi thường khi không hướng dẫn cách sử dụng mà gây thiệt hại?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu443"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_7fb3d04c",
+  "question": "Bắt buộc có bao nhiêu cổ đông sáng lập công ty cổ phần?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu120"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_80719864",
+  "question": "Hợp đồng tặng cho bất động sản có hiệu lực từ khi nào?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu459"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_85bcd54f",
+  "question": "Sổ đăng ký thành viên có bắt buộc phải lập thành văn bản hay không?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu48"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_8927191d",
+  "question": "Đã lập di chúc miệng, có thể hủy bỏ không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu629"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_90631b16",
+  "question": "Không trả nợ đúng hạn có phải trả thêm tiền lãi không và nếu có thì mức trả là bao nhiêu?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu466"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_9109df60",
+  "question": "Con làm bạn gãy tay thì phụ huynh có phải bồi thường?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu584",
+   "BLDS2015_Dieu585",
+   "BLDS2015_Dieu586"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_93096fd6",
+  "question": "Hiệu lực pháp lý của di chúc miệng khi người lập di chúc phục hồi sức khỏe?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu629"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_934752ba",
+  "question": "Người thi công thì có phải bồi thường trong việc để nhà cửa, công trình xây dựng khác gây thiệt hại không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu605"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_93507da0",
+  "question": "Có phải tất cả người thừa kế đều có quyền từ chối nhận di sản không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu620"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_957060b6",
+  "question": "Theo quy định của pháp luật, hợp đồng hợp tác là gì?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu504"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_9e15a63a",
+  "question": "Có được đòi lại di sản thừa kế mà trước đây đã từ chối không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu620"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_a5b0253f",
+  "question": "Chủ doanh nghiệp tư nhân có phải chịu những khoản nợ sau khi bán doanh nghiệp?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu192"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_a67a1f46",
+  "question": "Một người có được đại diện cho cả hai bên trong hợp đồng chuyển nhượng vốn?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu141"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_a908a6f6",
+  "question": "Không góp đủ vốn có bị khai trừ ra khỏi công ty?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu185"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_aa264b2f",
+  "question": "Hội đồng thành viên có phải cơ quan quyết định cao nhất của công ty TNHH hai thành viên?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu55"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_aeb61263",
+  "question": "Di chúc của người không biết chữ có bắt buộc phải công chứng hay chứng thực không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu630"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_bdd32565",
+  "question": "Công ty cổ phần thay đổi cổ đông sáng lập có phải thông báo với Sở Kế hoạch đầu tư hay không?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu32"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_cb3e1553",
+  "question": "Có được cho thuê ô tô đang bị thế chấp cho ngân hàng không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu321"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_d4ae67b4",
+  "question": "Phải chứng thực chữ ký trên bản di chúc miệng được ghi chép lại trong thời gian bao lâu?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu630"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_d4ffffae",
+  "question": "Thời điểm nào thành viên hợp danh mới rút được vốn khỏi công ty?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu185"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_d754b453",
+  "question": "Bên vận chuyển có quyền yêu cầu bên thuê vận chuyển thanh toán chi phí chờ đợi được không?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu532"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_d849247c",
+  "question": "Được xem là doanh nghiệp nhà nước khi nhà nước nắm giữ 51% vốn điều lệ trong doanh nghiệp không?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu88"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_ea422ee6",
+  "question": "Công ty có phải cập nhật thay đổi thành viên trong sổ đăng ký thành viên không?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu48"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_ea92c7ed",
+  "question": "Áp dụng tương tự pháp luật trong quan hệ dân sự được quy định như thế nào?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu6"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_f4776844",
+  "question": "Công ty làm HĐ mua xe và cho thuê lại nhằm cho vay với lãi cao có vi phạm?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu124"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_f5af352c",
+  "question": "Thành viên hợp danh có được rút vốn ra khỏi công ty hay không?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu185"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "Z_fd00b54b",
+  "question": "Gà, vịt nếu đi lạc vào nhà ai thì của nhà người đó được quy định như thế nào?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu232"
+  ],
+  "reference_answer": "",
+  "source": "zalo",
+  "checked_by": null
+ },
+ {
+  "id": "TM_001",
+  "question": "Theo Luật Thương mại 2005, hoạt động thương mại được định nghĩa như thế nào?",
+  "type": "situational",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu3_Khoan1"
+  ],
+  "reference_answer": "Hoạt động nhằm mục đích sinh lợi, bao gồm mua bán hàng hoá, cung ứng dịch vụ, đầu tư, xúc tiến thương mại và các hoạt động nhằm mục đích sinh lợi khác.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "TM_002",
+  "question": "Luật Thương mại phân biệt thói quen và tập quán thương mại như thế nào?",
+  "type": "situational",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu3_Khoan3",
+   "LTM2005_Dieu3_Khoan4"
+  ],
+  "reference_answer": "Thói quen: quy tắc xử sự hình thành và lặp lại nhiều lần giữa các bên. Tập quán: thói quen được thừa nhận rộng rãi trên vùng/miền/lĩnh vực.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "TM_003",
+  "question": "Thương nhân theo Luật Thương mại bao gồm những chủ thể nào?",
+  "type": "situational",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu6_Khoan1"
+  ],
+  "reference_answer": "Tổ chức kinh tế được thành lập hợp pháp, cá nhân hoạt động thương mại độc lập, thường xuyên và có đăng ký kinh doanh.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "TM_004",
+  "question": "Nhà nước có thể thực hiện độc quyền thương mại trong trường hợp nào?",
+  "type": "situational",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu6_Khoan4"
+  ],
+  "reference_answer": "Độc quyền Nhà nước có thời hạn đối với một số hàng hóa, dịch vụ hoặc địa bàn để bảo đảm lợi ích quốc gia; Chính phủ quy định danh mục cụ thể.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "TM_005",
+  "question": "Hợp đồng mua bán hàng hóa có thể được thể hiện bằng những hình thức nào?",
+  "type": "situational",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu24"
+  ],
+  "reference_answer": "Bằng lời nói, bằng văn bản hoặc xác lập bằng hành vi cụ thể; trường hợp pháp luật yêu cầu phải lập thành văn bản thì phải tuân theo.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "TM_006",
+  "question": "Khi hợp đồng mua bán không quy định địa điểm giao hàng, địa điểm giao hàng được xác định như thế nào?",
+  "type": "situational",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu35_Khoan2"
+  ],
+  "reference_answer": "Nếu hàng gắn liền đất đai → tại nơi có hàng; nếu có vận chuyển → giao cho người vận chuyển đầu tiên; nếu biết địa điểm kho/xếp hàng/sản xuất → giao tại đó; còn lại → tại địa điểm kinh doanh của bên bán.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "TM_007",
+  "question": "Hàng hóa được coi là không phù hợp với hợp đồng mua bán khi nào?",
+  "type": "situational",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu39_Khoan1"
+  ],
+  "reference_answer": "Khi không phù hợp mục đích sử dụng thông thường; không phù hợp mục đích cụ thể đã cho bên bán biết; không bảo đảm chất lượng như mẫu; hoặc không được bảo quản, đóng gói theo cách thức thông thường.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "TM_008",
+  "question": "Khi có địa điểm giao hàng xác định, rủi ro về mất mát hoặc hư hỏng hàng hóa chuyển từ bên bán sang bên mua khi nào?",
+  "type": "situational",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu57"
+  ],
+  "reference_answer": "Khi hàng hoá đã được giao cho bên mua hoặc người được bên mua uỷ quyền nhận hàng tại địa điểm đó, kể cả khi bên bán giữ lại chứng từ xác lập quyền sở hữu.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "TM_009",
+  "question": "Thời điểm chuyển quyền sở hữu hàng hóa trong hợp đồng mua bán theo Luật Thương mại?",
+  "type": "situational",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu62"
+  ],
+  "reference_answer": "Kể từ thời điểm hàng hóa được chuyển giao, trừ trường hợp pháp luật có quy định khác hoặc các bên có thỏa thuận khác.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "TM_010",
+  "question": "Luật Thương mại quy định những hình thức khuyến mại nào?",
+  "type": "situational",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu92"
+  ],
+  "reference_answer": "9 hình thức: hàng mẫu, tặng hàng, giảm giá, phiếu mua hàng/dùng dịch vụ, phiếu dự thi, chương trình may rủi, khách hàng thường xuyên, chương trình văn hóa/giải trí, hình thức khác được chấp thuận.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "TM_011",
+  "question": "Những hành vi nào bị cấm trong hoạt động khuyến mại?",
+  "type": "situational",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu100"
+  ],
+  "reference_answer": "10 nhóm hành vi, gồm khuyến mại hàng cấm/hạn chế/chưa được phép lưu thông, rượu-bia cho người dưới 18, thuốc lá và rượu ≥30 độ, khuyến mại thiếu trung thực, tại trường học/bệnh viện/cơ quan nhà nước, cạnh tranh không lành mạnh, vượt hạn mức.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "TM_012",
+  "question": "Luật Thương mại 2005 quy định những loại chế tài nào trong thương mại?",
+  "type": "situational",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu292"
+  ],
+  "reference_answer": "Buộc thực hiện đúng hợp đồng; phạt vi phạm; buộc bồi thường thiệt hại; tạm ngừng thực hiện hợp đồng; đình chỉ thực hiện hợp đồng; hủy bỏ hợp đồng; các biện pháp khác do các bên thỏa thuận.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "TM_013",
+  "question": "Mức phạt vi phạm hợp đồng tối đa theo Luật Thương mại là bao nhiêu?",
+  "type": "situational",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu301"
+  ],
+  "reference_answer": "Không quá 8% giá trị phần nghĩa vụ hợp đồng bị vi phạm, trừ trường hợp quy định tại Điều 266.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "TM_014",
+  "question": "Thời hiệu khởi kiện áp dụng đối với các tranh chấp thương mại là bao lâu?",
+  "type": "situational",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu319"
+  ],
+  "reference_answer": "Hai năm, kể từ thời điểm quyền và lợi ích hợp pháp bị xâm phạm.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "LD_001",
+  "question": "Bộ luật Lao động 2019 định nghĩa người lao động như thế nào và độ tuổi lao động tối thiểu là bao nhiêu?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu3_Khoan1"
+  ],
+  "reference_answer": "Người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát. Độ tuổi lao động tối thiểu là đủ 15 tuổi.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "LD_002",
+  "question": "Người sử dụng lao động theo Bộ luật Lao động 2019 bao gồm những chủ thể nào?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu3_Khoan2"
+  ],
+  "reference_answer": "Doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động theo thỏa thuận.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "LD_003",
+  "question": "Quấy rối tình dục tại nơi làm việc được Bộ luật Lao động 2019 định nghĩa như thế nào?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu3_Khoan9"
+  ],
+  "reference_answer": "Hành vi có tính chất tình dục của bất kỳ người nào đối với người khác tại nơi làm việc mà không được người đó mong muốn hoặc chấp nhận.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "LD_004",
+  "question": "Bộ luật Lao động 2019 nghiêm cấm những hành vi nào trong lĩnh vực lao động?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu8"
+  ],
+  "reference_answer": "7 nhóm: phân biệt đối xử; ngược đãi, cưỡng bức lao động; quấy rối tình dục; lợi dụng dạy nghề/tập nghề trục lợi; sử dụng lao động chưa qua đào tạo cho nghề yêu cầu chứng chỉ; lừa gạt tuyển dụng/mua bán người; sử dụng lao động chưa thành niên trái pháp luật.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "LD_005",
+  "question": "Hợp đồng lao động có thể giao kết bằng lời nói trong trường hợp nào?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu14_Khoan2"
+  ],
+  "reference_answer": "Đối với hợp đồng có thời hạn dưới 01 tháng, trừ trường hợp quy định tại khoản 2 Điều 18, điểm a khoản 1 Điều 145 và khoản 1 Điều 162.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "LD_006",
+  "question": "Bộ luật Lao động 2019 quy định có những loại hợp đồng lao động nào?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu20_Khoan1"
+  ],
+  "reference_answer": "Hai loại: hợp đồng lao động không xác định thời hạn và hợp đồng lao động xác định thời hạn (không quá 36 tháng).",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "LD_007",
+  "question": "Thời gian thử việc tối đa đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật từ cao đẳng trở lên là bao lâu?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu25_Khoan2"
+  ],
+  "reference_answer": "Không quá 60 ngày.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "LD_008",
+  "question": "Tiền lương thử việc tối thiểu phải bằng bao nhiêu phần trăm mức lương của công việc đó?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu26"
+  ],
+  "reference_answer": "Ít nhất bằng 85% mức lương của công việc đó.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "LD_009",
+  "question": "Người sử dụng lao động không được làm gì khi giao kết, thực hiện hợp đồng lao động?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu17"
+  ],
+  "reference_answer": "Không giữ bản chính giấy tờ tùy thân/văn bằng/chứng chỉ; không yêu cầu bảo đảm bằng tiền/tài sản; không buộc người lao động làm việc để trả nợ.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "LD_010",
+  "question": "Người lao động được đơn phương chấm dứt hợp đồng lao động không cần báo trước trong những trường hợp nào?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu35_Khoan2"
+  ],
+  "reference_answer": "7 trường hợp, gồm không được bố trí đúng công việc/địa điểm/điều kiện; không được trả đủ lương hoặc trả không đúng hạn; bị ngược đãi, đánh đập, nhục mạ, cưỡng bức lao động; bị quấy rối tình dục; lao động nữ mang thai phải nghỉ việc; đủ tuổi nghỉ hưu; NSDLĐ cung cấp thông tin không trung thực.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "LD_011",
+  "question": "Người sử dụng lao động có quyền đơn phương chấm dứt hợp đồng lao động trong những trường hợp nào?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu36_Khoan1"
+  ],
+  "reference_answer": "7 trường hợp: NLĐ thường xuyên không hoàn thành công việc; ốm đau/tai nạn điều trị dài; thiên tai/hỏa hoạn/dịch bệnh/di dời/thu hẹp SXKD; NLĐ không có mặt sau thời hạn tạm hoãn; đủ tuổi nghỉ hưu; tự ý bỏ việc ≥5 ngày liên tục; cung cấp không trung thực thông tin khi giao kết.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "LD_012",
+  "question": "Khi nào người sử dụng lao động không được thực hiện quyền đơn phương chấm dứt hợp đồng lao động?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu37"
+  ],
+  "reference_answer": "Khi NLĐ ốm đau/tai nạn/bệnh nghề nghiệp đang điều trị; đang nghỉ hằng năm, nghỉ việc riêng; lao động nữ mang thai, đang nghỉ thai sản hoặc nuôi con dưới 12 tháng tuổi.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "LD_013",
+  "question": "Trợ cấp thôi việc theo Bộ luật Lao động 2019 được tính như thế nào?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu46_Khoan1"
+  ],
+  "reference_answer": "NSDLĐ trả trợ cấp thôi việc cho NLĐ làm việc thường xuyên từ đủ 12 tháng trở lên, mỗi năm làm việc trợ cấp một nửa tháng tiền lương; trừ trường hợp đủ điều kiện hưởng lương hưu và trường hợp điểm e khoản 1 Điều 36.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "LD_014",
+  "question": "Tiền lương làm thêm giờ vào ngày nghỉ hằng tuần ít nhất bằng bao nhiêu phần trăm?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu98_Khoan1"
+  ],
+  "reference_answer": "Ít nhất bằng 200%.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "LD_015",
+  "question": "Lao động nữ được nghỉ thai sản bao lâu khi sinh một con?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu139_Khoan1"
+  ],
+  "reference_answer": "06 tháng (trước và sau khi sinh); thời gian nghỉ trước khi sinh không quá 02 tháng.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "LD_016",
+  "question": "Lao động nữ mang thai làm nghề, công việc nặng nhọc, độc hại được chuyển sang làm công việc nhẹ hơn khi nào?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu137_Khoan2"
+  ],
+  "reference_answer": "Khi có thông báo cho NSDLĐ biết thì được chuyển sang công việc nhẹ hơn, an toàn hơn hoặc giảm 01 giờ làm việc hằng ngày mà không bị cắt giảm tiền lương và quyền, lợi ích cho đến hết thời gian nuôi con dưới 12 tháng tuổi.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "LD_017",
+  "question": "Tuổi nghỉ hưu của lao động nam trong điều kiện lao động bình thường được điều chỉnh theo lộ trình đến năm nào?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu169_Khoan2"
+  ],
+  "reference_answer": "Đến đủ 62 tuổi đối với lao động nam vào năm 2028 (và đủ 60 tuổi đối với lao động nữ vào năm 2035).",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DN_001",
+  "question": "Doanh nghiệp theo Luật Doanh nghiệp 2020 được định nghĩa như thế nào?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu4_Khoan10"
+  ],
+  "reference_answer": "Tổ chức có tên riêng, có tài sản, có trụ sở giao dịch, được thành lập hoặc đăng ký thành lập theo quy định của pháp luật nhằm mục đích kinh doanh.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DN_002",
+  "question": "Doanh nghiệp nhà nước theo Luật Doanh nghiệp 2020 bao gồm những loại nào?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu4_Khoan11",
+   "LDN2020_Dieu88_Khoan1"
+  ],
+  "reference_answer": "Doanh nghiệp do Nhà nước nắm giữ trên 50% vốn điều lệ hoặc tổng số cổ phần có quyền biểu quyết; gồm doanh nghiệp Nhà nước nắm giữ 100% vốn và doanh nghiệp Nhà nước nắm giữ trên 50% vốn.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DN_003",
+  "question": "Vốn điều lệ của công ty được định nghĩa như thế nào?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu4_Khoan34"
+  ],
+  "reference_answer": "Tổng giá trị tài sản do các thành viên, chủ sở hữu công ty đã góp hoặc cam kết góp khi thành lập công ty TNHH, công ty hợp danh; là tổng mệnh giá cổ phần đã bán hoặc được đăng ký mua khi thành lập công ty cổ phần.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DN_004",
+  "question": "Những tổ chức, cá nhân nào không có quyền thành lập và quản lý doanh nghiệp tại Việt Nam?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu17_Khoan2"
+  ],
+  "reference_answer": "Cơ quan nhà nước, đơn vị lực lượng vũ trang dùng tài sản nhà nước để thành lập DN thu lợi riêng; cán bộ, công chức, viên chức; sĩ quan, hạ sĩ quan QĐND/CAND; cán bộ lãnh đạo, quản lý nghiệp vụ trong DNNN; người chưa thành niên, hạn chế/mất NLHVDS; người đang bị truy cứu TNHS...; pháp nhân thương mại bị cấm kinh doanh.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DN_005",
+  "question": "Luật Doanh nghiệp 2020 nghiêm cấm những hành vi nào?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu16"
+  ],
+  "reference_answer": "7 nhóm: cấp/từ chối cấp GCN ĐKDN trái luật; ngăn cản chủ sở hữu/thành viên/cổ đông thực hiện quyền; kinh doanh không đăng ký; kê khai không trung thực; kê khai khống vốn; kinh doanh ngành cấm/chưa đủ điều kiện; lừa đảo, rửa tiền, tài trợ khủng bố.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DN_006",
+  "question": "Công ty trách nhiệm hữu hạn hai thành viên trở lên có tối đa bao nhiêu thành viên?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu46_Khoan1"
+  ],
+  "reference_answer": "Từ 02 đến 50 thành viên.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DN_007",
+  "question": "Thời hạn để thành viên công ty TNHH hai thành viên trở lên góp đủ vốn điều lệ đã cam kết là bao lâu?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu47_Khoan2"
+  ],
+  "reference_answer": "90 ngày kể từ ngày được cấp Giấy chứng nhận đăng ký doanh nghiệp.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DN_008",
+  "question": "Công ty cổ phần có tối thiểu bao nhiêu cổ đông?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu111_Khoan1"
+  ],
+  "reference_answer": "Tối thiểu 03 cổ đông và không hạn chế số lượng tối đa.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DN_009",
+  "question": "Các cổ đông sáng lập phải cùng nhau đăng ký mua tối thiểu bao nhiêu phần trăm tổng số cổ phần phổ thông được quyền chào bán khi thành lập công ty cổ phần?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu120_Khoan2"
+  ],
+  "reference_answer": "Ít nhất 20% tổng số cổ phần phổ thông được quyền chào bán.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DN_010",
+  "question": "Cổ phần phổ thông của cổ đông sáng lập bị hạn chế chuyển nhượng trong bao lâu?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu120_Khoan3"
+  ],
+  "reference_answer": "Trong thời hạn 03 năm kể từ ngày công ty được cấp Giấy chứng nhận đăng ký doanh nghiệp.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DN_011",
+  "question": "Người đại diện theo pháp luật của doanh nghiệp có những trách nhiệm gì?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu13"
+  ],
+  "reference_answer": "Thực hiện quyền và nghĩa vụ trung thực, cẩn trọng, tốt nhất nhằm bảo đảm lợi ích hợp pháp của DN; trung thành với lợi ích DN; thông báo kịp thời, đầy đủ, chính xác về DN mà mình/người có liên quan làm chủ hoặc có cổ phần, phần vốn góp.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DN_012",
+  "question": "Doanh nghiệp tư nhân có được phát hành chứng khoán không?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu188_Khoan2"
+  ],
+  "reference_answer": "Không. Doanh nghiệp tư nhân không được phát hành bất kỳ loại chứng khoán nào.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DN_013",
+  "question": "Mỗi cá nhân được quyền thành lập tối đa bao nhiêu doanh nghiệp tư nhân?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu188_Khoan3"
+  ],
+  "reference_answer": "Mỗi cá nhân chỉ được quyền thành lập một doanh nghiệp tư nhân.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DN_014",
+  "question": "Công ty hợp danh phải có ít nhất bao nhiêu thành viên hợp danh?",
+  "type": "situational",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu177_Khoan1"
+  ],
+  "reference_answer": "Ít nhất 02 thành viên hợp danh là chủ sở hữu chung của công ty.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DS_001",
+  "question": "Người thành niên theo Bộ luật Dân sự 2015 là người từ bao nhiêu tuổi?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu20_Khoan1"
+  ],
+  "reference_answer": "Từ đủ mười tám tuổi trở lên.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DS_002",
+  "question": "Người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi có thể tự mình xác lập, thực hiện những giao dịch dân sự nào?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu21_Khoan4"
+  ],
+  "reference_answer": "Tự mình xác lập, thực hiện giao dịch dân sự, trừ giao dịch liên quan đến bất động sản, động sản phải đăng ký và giao dịch khác theo quy định của luật phải được người đại diện theo pháp luật đồng ý.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DS_003",
+  "question": "Điều kiện để một người bị Tòa án tuyên bố mất năng lực hành vi dân sự là gì?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu22_Khoan1"
+  ],
+  "reference_answer": "Khi một người do bị bệnh tâm thần hoặc mắc bệnh khác mà không thể nhận thức, làm chủ được hành vi; theo yêu cầu của người có quyền, lợi ích liên quan hoặc cơ quan, tổ chức hữu quan, Tòa án ra quyết định trên cơ sở kết luận giám định pháp y tâm thần.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DS_004",
+  "question": "Các nguyên tắc cơ bản của pháp luật dân sự theo Bộ luật Dân sự 2015 gồm những gì?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu3"
+  ],
+  "reference_answer": "Bình đẳng, không phân biệt đối xử; tự do, tự nguyện cam kết, thỏa thuận; thiện chí, trung thực; không xâm phạm lợi ích quốc gia, dân tộc, lợi ích công cộng, quyền và lợi ích hợp pháp của người khác; tự chịu trách nhiệm.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DS_005",
+  "question": "Giao dịch dân sự có hiệu lực khi có đủ những điều kiện nào?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu117_Khoan1"
+  ],
+  "reference_answer": "Chủ thể có NLPLDS, NLHVDS phù hợp; hoàn toàn tự nguyện; mục đích và nội dung không vi phạm điều cấm của luật, không trái đạo đức xã hội.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DS_006",
+  "question": "Giao dịch dân sự vô hiệu do bị lừa dối, đe dọa, cưỡng ép được quy định như thế nào?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu127"
+  ],
+  "reference_answer": "Khi một bên tham gia do bị lừa dối hoặc bị đe dọa, cưỡng ép thì có quyền yêu cầu Tòa án tuyên bố giao dịch vô hiệu. Lừa dối là hành vi cố ý làm bên kia hiểu sai lệch; đe dọa, cưỡng ép là hành vi cố ý buộc bên kia thực hiện nhằm tránh thiệt hại.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DS_007",
+  "question": "Thời hiệu yêu cầu Tòa án tuyên bố giao dịch dân sự vô hiệu do bị nhầm lẫn, bị lừa dối, bị đe dọa là bao lâu?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu132_Khoan1"
+  ],
+  "reference_answer": "02 năm kể từ ngày người bị nhầm lẫn, bị lừa dối biết hoặc phải biết; hoặc kể từ ngày người có hành vi đe dọa, cưỡng ép chấm dứt hành vi.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DS_008",
+  "question": "Quyền nhân thân theo Bộ luật Dân sự 2015 được hiểu như thế nào?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu25_Khoan1"
+  ],
+  "reference_answer": "Quyền dân sự gắn liền với mỗi cá nhân, không thể chuyển giao cho người khác, trừ trường hợp luật khác có liên quan quy định khác.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DS_009",
+  "question": "Quyền của cá nhân đối với hình ảnh được quy định như thế nào?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu32"
+  ],
+  "reference_answer": "Cá nhân có quyền đối với hình ảnh của mình; việc sử dụng hình ảnh phải được người đó đồng ý; nếu vì mục đích thương mại thì phải trả thù lao, trừ khi có thỏa thuận khác.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DS_010",
+  "question": "Quyền về đời sống riêng tư, bí mật cá nhân, bí mật gia đình được quy định như thế nào?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu38"
+  ],
+  "reference_answer": "Là bất khả xâm phạm và được pháp luật bảo vệ. Việc thu thập, lưu giữ, sử dụng, công khai thông tin liên quan đến đời sống riêng tư, bí mật cá nhân phải được người đó đồng ý; bí mật gia đình phải được các thành viên gia đình đồng ý.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DS_011",
+  "question": "Quyền sở hữu bao gồm những quyền nào?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu158"
+  ],
+  "reference_answer": "Ba quyền: quyền chiếm hữu, quyền sử dụng và quyền định đoạt tài sản của chủ sở hữu theo quy định của luật.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DS_012",
+  "question": "Thời hiệu khởi kiện để yêu cầu Tòa án giải quyết tranh chấp hợp đồng là bao lâu?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu429"
+  ],
+  "reference_answer": "03 năm kể từ ngày người có quyền yêu cầu biết hoặc phải biết quyền và lợi ích hợp pháp của mình bị xâm phạm.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DS_013",
+  "question": "Lãi suất vay theo thỏa thuận không được vượt quá bao nhiêu phần trăm một năm theo Bộ luật Dân sự 2015?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu468_Khoan1"
+  ],
+  "reference_answer": "Không được vượt quá 20%/năm của khoản tiền vay, trừ trường hợp luật khác có liên quan quy định khác.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DS_014",
+  "question": "Trách nhiệm bồi thường thiệt hại ngoài hợp đồng phát sinh khi nào?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu584_Khoan1"
+  ],
+  "reference_answer": "Khi một người có hành vi xâm phạm tính mạng, sức khoẻ, danh dự, nhân phẩm, uy tín, tài sản, quyền, lợi ích hợp pháp khác của người khác mà gây thiệt hại thì phải bồi thường, trừ trường hợp luật quy định khác.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DS_015",
+  "question": "Thời hiệu khởi kiện yêu cầu bồi thường thiệt hại ngoài hợp đồng là bao lâu?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu588"
+  ],
+  "reference_answer": "03 năm kể từ ngày người có quyền yêu cầu biết hoặc phải biết quyền, lợi ích hợp pháp của mình bị xâm phạm.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DS_016",
+  "question": "Những trường hợp nào thì thừa kế theo pháp luật được áp dụng?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu650_Khoan1"
+  ],
+  "reference_answer": "Khi không có di chúc; di chúc không hợp pháp; người thừa kế theo di chúc chết trước hoặc chết cùng thời điểm với người lập di chúc, cơ quan/tổ chức hưởng thừa kế theo di chúc không còn tồn tại; người được chỉ định làm người thừa kế theo di chúc mà không có quyền hưởng di sản hoặc từ chối nhận di sản.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DS_017",
+  "question": "Hàng thừa kế thứ nhất theo pháp luật gồm những ai?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu651_Khoan1"
+  ],
+  "reference_answer": "Vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DS_018",
+  "question": "Thời hiệu để người thừa kế yêu cầu chia di sản thừa kế là bao lâu?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu623_Khoan1"
+  ],
+  "reference_answer": "30 năm đối với bất động sản, 10 năm đối với động sản, kể từ thời điểm mở thừa kế.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DS_019",
+  "question": "Những người thừa kế nào không phụ thuộc vào nội dung của di chúc?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu644_Khoan1"
+  ],
+  "reference_answer": "Con chưa thành niên, cha, mẹ, vợ, chồng; con thành niên mà không có khả năng lao động — vẫn được hưởng phần di sản bằng hai phần ba suất của một người thừa kế theo pháp luật nếu di sản được chia theo pháp luật.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "DS_020",
+  "question": "Đặt cọc trong giao dịch dân sự được quy định như thế nào?",
+  "type": "situational",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu328"
+  ],
+  "reference_answer": "Là việc một bên giao cho bên kia một khoản tiền hoặc kim khí quý, đá quý hoặc vật có giá trị khác trong một thời hạn để bảo đảm giao kết hoặc thực hiện hợp đồng. Nếu bên đặt cọc từ chối giao kết/thực hiện thì mất tài sản đặt cọc; nếu bên nhận đặt cọc từ chối thì phải trả lại và trả thêm khoản tiền tương đương.",
+  "source": "synthetic",
+  "checked_by": null
+ },
+ {
+  "id": "M_001",
+  "question": "Người lao động làm việc theo HĐLĐ không xác định thời hạn muốn đơn phương chấm dứt hợp đồng thì phải báo trước bao nhiêu ngày?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu35_Khoan1"
+  ],
+  "reference_answer": "Phải báo trước cho người sử dụng lao động ít nhất 45 ngày.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_002",
+  "question": "Người sử dụng lao động có được giữ bản chính giấy tờ tùy thân của người lao động khi giao kết hợp đồng không?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu17_Khoan1"
+  ],
+  "reference_answer": "Không được giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ của người lao động.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_003",
+  "question": "Người lao động làm việc vào ngày nghỉ lễ, tết được hưởng lương làm thêm giờ ít nhất là bao nhiêu phần trăm?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu98_Khoan1"
+  ],
+  "reference_answer": "Ít nhất bằng 300% chưa kể tiền lương ngày lễ, tết, ngày nghỉ có hưởng lương đối với người lao động hưởng lương ngày.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_004",
+  "question": "Người lao động làm việc đủ 12 tháng cho một người sử dụng lao động trong điều kiện bình thường thì được nghỉ hằng năm bao nhiêu ngày?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu113_Khoan1"
+  ],
+  "reference_answer": "Được nghỉ 12 ngày làm việc hưởng nguyên lương.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_005",
+  "question": "Khi người lao động kết hôn thì được nghỉ việc hưởng nguyên lương bao nhiêu ngày?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu115_Khoan1"
+  ],
+  "reference_answer": "Được nghỉ 03 ngày và hưởng nguyên lương.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_006",
+  "question": "Thời gian thử việc đối với công việc của người quản lý doanh nghiệp theo Luật Doanh nghiệp tối đa là bao nhiêu ngày?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu25_Khoan1"
+  ],
+  "reference_answer": "Không quá 180 ngày đối với công việc của người quản lý doanh nghiệp.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_007",
+  "question": "Người sử dụng lao động có được sa thải lao động nữ đang nuôi con dưới 12 tháng tuổi không?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu137_Khoan3"
+  ],
+  "reference_answer": "Người sử dụng lao động không được sa thải hoặc đơn phương chấm dứt hợp đồng lao động đối với lao động nữ vì lý do kết hôn, mang thai, nghỉ thai sản, nuôi con dưới 12 tháng tuổi.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_008",
+  "question": "Trong năm người lao động làm việc thêm giờ thì tổng số giờ làm thêm không được quá bao nhiêu giờ?",
+  "type": "situational",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu107_Khoan2"
+  ],
+  "reference_answer": "Không quá 200 giờ trong 01 năm, trừ một số trường hợp đặc biệt được làm thêm không quá 300 giờ.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_009",
+  "question": "Mức phạt vi phạm nghĩa vụ hợp đồng thương mại do các bên thỏa thuận nhưng không được vượt quá bao nhiêu phần trăm giá trị phần nghĩa vụ bị vi phạm?",
+  "type": "situational",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu301"
+  ],
+  "reference_answer": "Không quá 8% giá trị phần nghĩa vụ hợp đồng bị vi phạm, trừ trường hợp giám định sai do lỗi của thương nhân kinh doanh dịch vụ giám định.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_010",
+  "question": "Thời hạn khiếu nại đối với số lượng hàng hóa trong hoạt động thương mại là bao lâu kể từ ngày giao hàng?",
+  "type": "situational",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu318_Khoan1"
+  ],
+  "reference_answer": "03 tháng kể từ ngày giao hàng đối với khiếu nại về số lượng hàng hoá.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_011",
+  "question": "Thời hiệu khởi kiện áp dụng đối với các tranh chấp thương mại là bao lâu kể từ thời điểm quyền và lợi ích hợp pháp bị xâm phạm?",
+  "type": "situational",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu319"
+  ],
+  "reference_answer": "02 năm kể từ thời điểm quyền và lợi ích hợp pháp bị xâm phạm.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_012",
+  "question": "Bên vi phạm hợp đồng thương mại được miễn trách nhiệm bồi thường trong những trường hợp nào?",
+  "type": "situational",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu294_Khoan1"
+  ],
+  "reference_answer": "Trường hợp xảy ra sự kiện bất khả kháng; hành vi vi phạm hoàn toàn do lỗi của bên kia; hành vi do thực hiện quyết định của cơ quan nhà nước; hoặc các trường hợp miễn trách nhiệm đã thỏa thuận.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_013",
+  "question": "Đại diện cho thương nhân là gì theo Luật Thương mại 2005?",
+  "type": "situational",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu141_Khoan1"
+  ],
+  "reference_answer": "Là việc một thương nhân nhận uỷ nhiệm của thương nhân khác để thực hiện các hoạt động thương mại với danh nghĩa, theo sự chỉ dẫn của thương nhân đó và được nhận thù lao.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_014",
+  "question": "Trường hợp các bên không thỏa thuận về giá dịch vụ thì giá dịch vụ thương mại được xác định như thế nào?",
+  "type": "situational",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu86"
+  ],
+  "reference_answer": "Được xác định theo giá của loại dịch vụ đó trong các điều kiện tương tự về phương thức cung ứng, thời điểm, thị trường địa lý.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_015",
+  "question": "Thương nhân có quyền yêu cầu trả tiền lãi do bên kia chậm thanh toán tiền hàng không?",
+  "type": "situational",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu306"
+  ],
+  "reference_answer": "Có quyền yêu cầu trả tiền lãi trên số tiền chậm trả theo lãi suất nợ quá hạn trung bình trên thị trường.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_016",
+  "question": "Vào tháng 5/2020, công ty giao kết hợp đồng lao động theo mùa vụ 6 tháng để thu hoạch nông sản thì loại hợp đồng này có đúng quy định pháp luật không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2020-05-10",
+  "gold_citations": [
+   "BLLD2012_Dieu22_Khoan1"
+  ],
+  "reference_answer": "Hợp lệ theo quy định của BLLĐ 2012 (cho phép ký hợp đồng lao động theo mùa vụ hoặc theo một công việc nhất định có thời hạn dưới 12 tháng).",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_017",
+  "question": "Vào tháng 6/2021, công ty có được ký loại hợp đồng lao động theo mùa vụ không, hay phải dùng loại hợp đồng nào?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2021-06-15",
+  "gold_citations": [
+   "BLLD2019_Dieu20_Khoan1"
+  ],
+  "reference_answer": "Không còn loại hợp đồng lao động theo mùa vụ riêng: BLLĐ 2019 chỉ còn 2 loại là hợp đồng không xác định thời hạn và hợp đồng xác định thời hạn (không quá 36 tháng). Công việc mùa vụ ký hợp đồng xác định thời hạn.",
+  "source": "manual",
+  "checked_by": null
+ },
+ {
+  "id": "M_018",
+  "question": "Năm 2019, tôi làm việc theo hợp đồng lao động xác định thời hạn 24 tháng. Tôi muốn đơn phương chấm dứt hợp đồng khi không có lý do luật định mà chỉ báo trước 30 ngày có được không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2019-08-20",
+  "gold_citations": [
+   "BLLD2012_Dieu37_Khoan1"
+  ],
+  "reference_answer": "Không được, theo BLLĐ 2012 người lao động làm việc theo HĐLĐ xác định thời hạn khi đơn phương chấm dứt hợp đồng phải có một trong các lý do luật định và báo trước.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_019",
+  "question": "Vào năm 2022, tôi làm việc theo hợp đồng xác định thời hạn 2 năm. Tôi có quyền nghỉ việc mà không cần lý do chỉ cần báo trước đủ 30 ngày không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2022-03-10",
+  "gold_citations": [
+   "BLLD2019_Dieu35_Khoan1"
+  ],
+  "reference_answer": "Được, BLLĐ 2019 cho phép người lao động có quyền đơn phương chấm dứt hợp đồng lao động không cần lý do, chỉ cần báo trước ít nhất 30 ngày.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_020",
+  "question": "Năm 2020, người lao động được nghỉ làm việc hưởng nguyên lương vào dịp lễ Quốc khánh 02 tháng 9 bao nhiêu ngày?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2020-08-15",
+  "gold_citations": [
+   "BLLD2012_Dieu115_Khoan1"
+  ],
+  "reference_answer": "01 ngày (ngày 02 tháng 9 dương lịch).",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_021",
+  "question": "Năm 2021, dịp Quốc khánh người lao động được nghỉ hưởng nguyên lương bao nhiêu ngày theo luật định?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2021-08-20",
+  "gold_citations": [
+   "BLLD2019_Dieu112_Khoan1"
+  ],
+  "reference_answer": "02 ngày (ngày 02 tháng 9 dương lịch và 01 ngày liền kề trước hoặc sau).",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_022",
+  "question": "Tháng 4/2018, công ty ký hợp đồng thử việc 4 tháng đối với vị trí Giám đốc điều hành thì có đúng luật không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2018-04-10",
+  "gold_citations": [
+   "BLLD2012_Dieu27_Khoan1"
+  ],
+  "reference_answer": "Sai quy định, theo BLLĐ 2012 thời gian thử việc tối đa chỉ là 60 ngày đối với công việc có chức danh cần trình độ cao đẳng trở lên.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_023",
+  "question": "Năm 2022, doanh nghiệp thỏa thuận thử việc 150 ngày với vị trí Tổng giám đốc thì có hợp pháp không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2022-02-15",
+  "gold_citations": [
+   "BLLD2019_Dieu25_Khoan1"
+  ],
+  "reference_answer": "Hợp pháp, BLLĐ 2019 cho phép thử việc không quá 180 ngày đối với công việc của người quản lý doanh nghiệp.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_024",
+  "question": "Vào năm 2019, người sử dụng lao động có được tổ chức cho người lao động làm thêm 38 giờ trong một tháng không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2019-11-01",
+  "gold_citations": [
+   "BLLD2012_Dieu106_Khoan2"
+  ],
+  "reference_answer": "Không được, BLLĐ 2012 quy định số giờ làm thêm không được quá 30 giờ trong 01 tháng.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_025",
+  "question": "Vào năm 2022, công ty yêu cầu người lao động làm thêm 35 giờ trong tháng có vi phạm trần giờ làm thêm tháng không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2022-05-20",
+  "gold_citations": [
+   "BLLD2019_Dieu107_Khoan2"
+  ],
+  "reference_answer": "Không vi phạm, BLLĐ 2019 cho phép số giờ làm thêm không quá 40 giờ trong 01 tháng.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_026",
+  "question": "Đến đầu năm 2020, điều kiện về tuổi nghỉ hưu của người lao động nam trong điều kiện bình thường là bao nhiêu tuổi?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2020-01-10",
+  "gold_citations": [
+   "BLLD2012_Dieu187_Khoan1"
+  ],
+  "reference_answer": "Nam đủ 60 tuổi và nữ đủ 55 tuổi.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_027",
+  "question": "Kể từ năm 2021, tuổi nghỉ hưu của lao động nam làm việc trong điều kiện bình thường bắt đầu từ bao nhiêu tuổi?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2021-03-01",
+  "gold_citations": [
+   "BLLD2019_Dieu169_Khoan2"
+  ],
+  "reference_answer": "Kể từ năm 2021 là đủ 60 tuổi 03 tháng đối với lao động nam (và đủ 55 tuổi 04 tháng đối với lao động nữ).",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_028",
+  "question": "Điều 357 Bộ luật Dân sự 2015 quy định gì?",
+  "type": "direct",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu357"
+  ],
+  "reference_answer": "Trách nhiệm trả lãi do chậm thực hiện nghĩa vụ trả tiền.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_029",
+  "question": "Điều 468 Bộ luật Dân sự 2015 quy định về vấn đề gì?",
+  "type": "direct",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu468"
+  ],
+  "reference_answer": "Lãi suất vay do các bên thỏa thuận và mức trần lãi suất 20%/năm.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_030",
+  "question": "Điều 300 Luật Thương mại 2005 quy định phạt vi phạm hợp đồng là gì?",
+  "type": "direct",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu300"
+  ],
+  "reference_answer": "Phạt vi phạm là việc bên bị vi phạm yêu cầu bên vi phạm trả một khoản tiền phạt do vi phạm hợp đồng nếu trong hợp đồng có thoả thuận.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_031",
+  "question": "Điều 17 Luật Doanh nghiệp 2020 quy định về những đối tượng nào không có quyền thành lập doanh nghiệp?",
+  "type": "direct",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu17_Khoan2"
+  ],
+  "reference_answer": "Cán bộ, công chức, viên chức; sĩ quan quân đội, công an; người chưa thành niên; người đang bị truy cứu trách nhiệm hình sự...",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_032",
+  "question": "Điều 60 Bộ luật Lao động 2019 quy định về việc gì?",
+  "type": "direct",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu60"
+  ],
+  "reference_answer": "Trách nhiệm của người sử dụng lao động về đào tạo, bồi dưỡng, nâng cao trình độ, kỹ năng nghề cho người lao động: lập kế hoạch và dành kinh phí hằng năm, báo cáo kết quả cho cơ quan chuyên môn về lao động cấp tỉnh.",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_033",
+  "question": "Người điều khiển xe mô tô vượt đèn đỏ thì bị xử phạt vi phạm hành chính bao nhiêu tiền?",
+  "type": "out_of_scope",
+  "domain": "ngoai_pham_vi",
+  "event_date": null,
+  "gold_citations": [],
+  "reference_answer": "Ngoài phạm vi kho dữ liệu (thuộc pháp luật xử phạt vi phạm hành chính giao thông đường bộ).",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_034",
+  "question": "Mức hình phạt cao nhất đối với tội trộm cắp tài sản theo Bộ luật Hình sự là bao nhiêu năm tù?",
+  "type": "out_of_scope",
+  "domain": "ngoai_pham_vi",
+  "event_date": null,
+  "gold_citations": [],
+  "reference_answer": "Ngoài phạm vi kho dữ liệu (thuộc Bộ luật Hình sự).",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_035",
+  "question": "Điều kiện để được cấp Giấy chứng nhận quyền sử dụng đất theo Luật Đất đai là gì?",
+  "type": "out_of_scope",
+  "domain": "ngoai_pham_vi",
+  "event_date": null,
+  "gold_citations": [],
+  "reference_answer": "Ngoài phạm vi kho dữ liệu (thuộc Luật Đất đai).",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_036",
+  "question": "Thủ tục đăng ký kết hôn với người nước ngoài tại Việt Nam được thực hiện ở đâu?",
+  "type": "out_of_scope",
+  "domain": "ngoai_pham_vi",
+  "event_date": null,
+  "gold_citations": [],
+  "reference_answer": "Ngoài phạm vi kho dữ liệu (thuộc Luật Hôn nhân và gia đình và Luật Hộ tịch).",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_037",
+  "question": "Mức thuế suất thuế thu nhập cá nhân đối với thu nhập từ tiền lương, tiền công được tính theo biểu thuế nào?",
+  "type": "out_of_scope",
+  "domain": "ngoai_pham_vi",
+  "event_date": null,
+  "gold_citations": [],
+  "reference_answer": "Ngoài phạm vi kho dữ liệu (thuộc Luật Thuế thu nhập cá nhân).",
+  "source": "manual",
+  "checked_by": "Dat"
+ },
+ {
+  "id": "M_038",
+  "question": "Tháng 9/2019, công ty thuê tôi làm một công việc tạm thời trong 2 tháng, hai bên chỉ thỏa thuận miệng, không ký giấy tờ gì. Hợp đồng lao động bằng lời nói như vậy có hợp pháp không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2019-09-05",
+  "gold_citations": [
+   "BLLD2012_Dieu16_Khoan2"
+  ],
+  "reference_answer": "Hợp pháp. Theo BLLĐ 2012, đối với công việc tạm thời có thời hạn dưới 03 tháng, các bên có thể giao kết hợp đồng lao động bằng lời nói.",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_039",
+  "question": "Năm 2023, cửa hàng nhận một nhân viên làm việc trong 2 tháng và chỉ thỏa thuận bằng lời nói. Giao kết hợp đồng lao động bằng lời nói trong trường hợp này có đúng luật không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2023-03-01",
+  "gold_citations": [
+   "BLLD2019_Dieu14_Khoan2"
+  ],
+  "reference_answer": "Không đúng. Theo BLLĐ 2019, chỉ được giao kết hợp đồng lao động bằng lời nói đối với hợp đồng có thời hạn dưới 01 tháng (trừ một số trường hợp); hợp đồng 2 tháng phải giao kết bằng văn bản (hoặc qua phương tiện điện tử).",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_040",
+  "question": "Năm 2018, thanh tra lao động phát hiện hợp đồng lao động của một công ty có nội dung trái pháp luật. Thanh tra lao động có quyền tuyên bố hợp đồng đó vô hiệu không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2018-06-12",
+  "gold_citations": [
+   "BLLD2012_Dieu51_Khoan1"
+  ],
+  "reference_answer": "Có. Theo BLLĐ 2012, Thanh tra lao động và Tòa án nhân dân đều có quyền tuyên bố hợp đồng lao động vô hiệu.",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_041",
+  "question": "Tháng 7/2022, tôi phát hiện hợp đồng lao động đã ký có điều khoản trái luật. Cơ quan nào có quyền tuyên bố hợp đồng vô hiệu, thanh tra lao động có thẩm quyền này không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2022-07-10",
+  "gold_citations": [
+   "BLLD2019_Dieu50"
+  ],
+  "reference_answer": "Chỉ Tòa án nhân dân có quyền tuyên bố hợp đồng lao động vô hiệu; theo BLLĐ 2019 thanh tra lao động không có thẩm quyền này.",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_042",
+  "question": "Tháng 3/2020, công ty phát hiện một nhân viên đã cung cấp thông tin không trung thực về bằng cấp khi giao kết hợp đồng lao động. Công ty có được đơn phương chấm dứt hợp đồng lao động vì lý do này không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2020-03-16",
+  "gold_citations": [
+   "BLLD2012_Dieu38_Khoan1"
+  ],
+  "reference_answer": "Không. Theo BLLĐ 2012, khoản 1 Điều 38 chỉ cho người sử dụng lao động đơn phương chấm dứt hợp đồng trong 4 trường hợp (thường xuyên không hoàn thành công việc; ốm đau, tai nạn điều trị dài ngày; thiên tai, hỏa hoạn, bất khả kháng; không có mặt sau thời hạn tạm hoãn); cung cấp thông tin không trung thực không thuộc các trường hợp này.",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_043",
+  "question": "Năm 2022, công ty phát hiện người lao động đã cung cấp không trung thực thông tin về kinh nghiệm làm việc khi giao kết hợp đồng, làm ảnh hưởng đến việc tuyển dụng. Công ty có quyền đơn phương chấm dứt hợp đồng không và có phải báo trước không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2022-09-20",
+  "gold_citations": [
+   "BLLD2019_Dieu36_Khoan1",
+   "BLLD2019_Dieu36_Khoan2"
+  ],
+  "reference_answer": "Có quyền, theo điểm g khoản 1 Điều 36 BLLĐ 2019 (thông tin không trung thực thuộc khoản 2 Điều 16, làm ảnh hưởng đến việc tuyển dụng). Phải báo trước theo khoản 2: ít nhất 45 ngày với hợp đồng không xác định thời hạn, 30 ngày với hợp đồng từ 12 đến 36 tháng, 03 ngày làm việc với hợp đồng dưới 12 tháng.",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_044",
+  "question": "Năm 2019, một nhân viên có hành vi quấy rối tình dục đồng nghiệp tại nơi làm việc. Theo quy định về các trường hợp áp dụng kỷ luật sa thải lúc đó, công ty có thể sa thải nhân viên này vì hành vi quấy rối tình dục không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2019-10-08",
+  "gold_citations": [
+   "BLLD2012_Dieu126"
+  ],
+  "reference_answer": "Không thể sa thải chỉ vì hành vi quấy rối tình dục: Điều 126 BLLĐ 2012 không quy định đây là căn cứ sa thải riêng. Chỉ sa thải được nếu hành vi đồng thời thuộc một trường hợp khác tại Điều 126, chẳng hạn gây thiệt hại nghiêm trọng hoặc đe dọa gây thiệt hại đặc biệt nghiêm trọng về tài sản, lợi ích của người sử dụng lao động (khoản 1).",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_045",
+  "question": "Tháng 4/2023, một nhân viên quấy rối tình dục tại nơi làm việc và hành vi này đã được quy định trong nội quy lao động của công ty. Công ty có được áp dụng hình thức kỷ luật sa thải không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2023-04-14",
+  "gold_citations": [
+   "BLLD2019_Dieu125_Khoan2"
+  ],
+  "reference_answer": "Có. Theo khoản 2 Điều 125 BLLĐ 2019, quấy rối tình dục tại nơi làm việc được quy định trong nội quy lao động là trường hợp được áp dụng kỷ luật sa thải.",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_046",
+  "question": "Năm 2018, tôi làm công việc văn phòng bình thường, ban ngày, liên tục 7 giờ mỗi ngày. Theo luật, tôi có được nghỉ giữa giờ ít nhất 30 phút tính vào giờ làm việc không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2018-11-20",
+  "gold_citations": [
+   "BLLD2012_Dieu108_Khoan1"
+  ],
+  "reference_answer": "Không thuộc trường hợp bắt buộc. Theo BLLĐ 2012, người lao động làm việc liên tục 08 giờ (hoặc 06 giờ đối với công việc đặc biệt nặng nhọc, độc hại, nguy hiểm) mới được nghỉ giữa giờ ít nhất 30 phút; làm 7 giờ công việc bình thường chưa đủ điều kiện.",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_047",
+  "question": "Năm 2024, tôi làm việc 7 tiếng mỗi ngày vào ban ngày. Tôi có được nghỉ giữa giờ không và tối thiểu bao lâu?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2024-02-05",
+  "gold_citations": [
+   "BLLD2019_Dieu109_Khoan1"
+  ],
+  "reference_answer": "Có. Theo khoản 1 Điều 109 BLLĐ 2019, người lao động làm việc từ 06 giờ trở lên trong một ngày được nghỉ giữa giờ ít nhất 30 phút liên tục (làm ban đêm ít nhất 45 phút).",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_048",
+  "question": "Tháng 6/2020, tôi có tranh chấp với công ty về tiền lương. Thời hiệu để tôi yêu cầu giải quyết tranh chấp lao động cá nhân này là bao lâu?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2020-06-01",
+  "gold_citations": [
+   "BLLD2012_Dieu202_Khoan1",
+   "BLLD2012_Dieu202_Khoan2"
+  ],
+  "reference_answer": "Theo BLLĐ 2012: 06 tháng đối với yêu cầu hòa giải viên lao động hòa giải và 01 năm đối với yêu cầu Tòa án giải quyết, kể từ ngày phát hiện ra hành vi vi phạm quyền, lợi ích hợp pháp.",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_049",
+  "question": "Năm 2022, tôi muốn yêu cầu Hội đồng trọng tài lao động giải quyết tranh chấp với công ty về việc bị trừ lương. Thời hiệu yêu cầu là bao lâu?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2022-10-03",
+  "gold_citations": [
+   "BLLD2019_Dieu190_Khoan2"
+  ],
+  "reference_answer": "09 tháng kể từ ngày phát hiện ra hành vi mà bên tranh chấp cho rằng quyền và lợi ích hợp pháp của mình bị vi phạm (khoản 2 Điều 190 BLLĐ 2019).",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_050",
+  "question": "Tháng 2/2019, một nhân viên công ty nhập ngũ thực hiện nghĩa vụ quân sự. Công ty có phải tạm ứng tiền lương cho người này không, và người lao động có phải hoàn trả khoản tạm ứng không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2019-02-18",
+  "gold_citations": [
+   "BLLD2012_Dieu100_Khoan2"
+  ],
+  "reference_answer": "Theo khoản 2 Điều 100 BLLĐ 2012, người sử dụng lao động phải tạm ứng tiền lương tương ứng số ngày nghỉ thực hiện nghĩa vụ công dân từ 01 tuần trở lên (tối đa 01 tháng lương); người lao động phải hoàn lại, trừ trường hợp thực hiện nghĩa vụ quân sự nên người nhập ngũ không phải hoàn trả.",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_051",
+  "question": "Năm 2023, tôi nhận lệnh nhập ngũ theo Luật Nghĩa vụ quân sự. Tôi có được công ty tạm ứng tiền lương không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2023-02-10",
+  "gold_citations": [
+   "BLLD2019_Dieu101_Khoan2"
+  ],
+  "reference_answer": "Không. Theo khoản 2 Điều 101 BLLĐ 2019, người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_052",
+  "question": "Tháng 8/2020, do sự cố đặc biệt, công ty trả lương chậm 10 ngày so với kỳ hạn. Công ty có phải trả thêm tiền lãi cho người lao động không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2020-08-15",
+  "gold_citations": [
+   "BLLD2012_Dieu96"
+  ],
+  "reference_answer": "Có. Theo Điều 96 BLLĐ 2012, trường hợp đặc biệt không thể trả lương đúng hạn thì không được chậm quá 01 tháng và phải trả thêm cho người lao động một khoản tiền ít nhất bằng lãi suất huy động tiền gửi do Ngân hàng Nhà nước công bố tại thời điểm trả lương, không phụ thuộc số ngày chậm.",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_053",
+  "question": "Năm 2023, vì lý do bất khả kháng, dù đã tìm mọi biện pháp khắc phục, công ty vẫn phải trả lương chậm 10 ngày so với kỳ hạn. Công ty có phải đền bù tiền lãi cho người lao động không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2023-05-10",
+  "gold_citations": [
+   "BLLD2019_Dieu97_Khoan4"
+  ],
+  "reference_answer": "Không bắt buộc. Theo khoản 4 Điều 97 BLLĐ 2019, trả lương chậm vì bất khả kháng không được quá 30 ngày; chỉ khi chậm từ 15 ngày trở lên mới phải đền bù khoản tiền ít nhất bằng lãi của số tiền trả chậm.",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_054",
+  "question": "Năm 2017, nhân viên công ty được gọi thực hiện nghĩa vụ tham gia Dân quân tự vệ. Đây có phải là trường hợp tạm hoãn thực hiện hợp đồng lao động theo luật không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2017-05-22",
+  "gold_citations": [
+   "BLLD2012_Dieu32_Khoan1",
+   "BLLD2012_Dieu32_Khoan5"
+  ],
+  "reference_answer": "Không phải trường hợp tạm hoãn đương nhiên theo luật. Điều 32 BLLĐ 2012 chỉ nêu nghĩa vụ quân sự, bị tạm giữ, tạm giam, đưa vào trường giáo dưỡng, cơ sở cai nghiện, giáo dục bắt buộc, lao động nữ mang thai; tham gia Dân quân tự vệ chỉ được tạm hoãn nếu hai bên thỏa thuận (khoản 5).",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_055",
+  "question": "Tháng 2/2022, tôi được gọi thực hiện nghĩa vụ tham gia Dân quân tự vệ. Hợp đồng lao động của tôi có được tạm hoãn không, và trong thời gian tạm hoãn tôi có được hưởng lương không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2022-02-21",
+  "gold_citations": [
+   "BLLD2019_Dieu30_Khoan1",
+   "BLLD2019_Dieu30_Khoan2"
+  ],
+  "reference_answer": "Có, theo điểm a khoản 1 Điều 30 BLLĐ 2019. Trong thời gian tạm hoãn người lao động không được hưởng lương và quyền, lợi ích đã giao kết trong hợp đồng, trừ trường hợp hai bên thỏa thuận hoặc pháp luật quy định khác.",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_056",
+  "question": "Năm 2019, trong thời gian thử việc tôi làm đạt yêu cầu nhưng muốn nghỉ. Tôi có được hủy bỏ thỏa thuận thử việc mà không cần báo trước và không phải bồi thường không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2019-04-03",
+  "gold_citations": [
+   "BLLD2012_Dieu29_Khoan2"
+  ],
+  "reference_answer": "Không thuộc quyền hủy bỏ theo khoản 2 Điều 29 BLLĐ 2012: quyền hủy bỏ thỏa thuận thử việc không cần báo trước, không phải bồi thường chỉ áp dụng khi việc làm thử không đạt yêu cầu mà hai bên đã thỏa thuận; việc làm thử đã đạt yêu cầu thì nằm ngoài phạm vi quy định này.",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_057",
+  "question": "Năm 2024, đang trong thời gian thử việc và công việc vẫn đạt yêu cầu, tôi muốn nghỉ. Tôi có phải báo trước hoặc bồi thường cho công ty không?",
+  "type": "temporal",
+  "domain": "lao_dong",
+  "event_date": "2024-06-10",
+  "gold_citations": [
+   "BLLD2019_Dieu27_Khoan2"
+  ],
+  "reference_answer": "Không. Theo khoản 2 Điều 27 BLLĐ 2019, trong thời gian thử việc mỗi bên có quyền hủy bỏ hợp đồng thử việc hoặc hợp đồng lao động đã giao kết mà không cần báo trước và không phải bồi thường.",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_058",
+  "question": "Điều 429 Bộ luật Dân sự 2015 quy định thời hiệu khởi kiện về hợp đồng là bao lâu?",
+  "type": "direct",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu429"
+  ],
+  "reference_answer": "03 năm, kể từ ngày người có quyền yêu cầu biết hoặc phải biết quyền và lợi ích hợp pháp của mình bị xâm phạm.",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_059",
+  "question": "Theo khoản 1 Điều 20 BLDS 2015, người thành niên là người bao nhiêu tuổi?",
+  "type": "direct",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu20_Khoan1"
+  ],
+  "reference_answer": "Người từ đủ mười tám tuổi trở lên.",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_060",
+  "question": "Khoản 3 Điều 418 Bộ luật Dân sự 2015 quy định thế nào về quan hệ giữa phạt vi phạm và bồi thường thiệt hại?",
+  "type": "direct",
+  "domain": "dan_su",
+  "event_date": null,
+  "gold_citations": [
+   "BLDS2015_Dieu418_Khoan3"
+  ],
+  "reference_answer": "Các bên có thể thỏa thuận bên vi phạm chỉ chịu phạt vi phạm hoặc vừa chịu phạt vi phạm vừa bồi thường thiệt hại; nếu có thỏa thuận phạt vi phạm nhưng không thỏa thuận vừa phạt vừa bồi thường thì bên vi phạm chỉ phải chịu phạt vi phạm.",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_061",
+  "question": "Điều 46 Luật Doanh nghiệp 2020 quy định công ty trách nhiệm hữu hạn hai thành viên trở lên có bao nhiêu thành viên?",
+  "type": "direct",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu46_Khoan1"
+  ],
+  "reference_answer": "Từ 02 đến 50 thành viên là tổ chức, cá nhân.",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_062",
+  "question": "Điểm b khoản 1 Điều 111 Luật Doanh nghiệp 2020 nói gì về số lượng cổ đông?",
+  "type": "direct",
+  "domain": "doanh_nghiep",
+  "event_date": null,
+  "gold_citations": [
+   "LDN2020_Dieu111_Khoan1"
+  ],
+  "reference_answer": "Cổ đông có thể là tổ chức, cá nhân; số lượng cổ đông tối thiểu là 03 và không hạn chế số lượng tối đa.",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_063",
+  "question": "Điều 319 Luật Thương mại 2005 quy định gì?",
+  "type": "direct",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu319"
+  ],
+  "reference_answer": "Thời hiệu khởi kiện đối với tranh chấp thương mại là hai năm, kể từ thời điểm quyền và lợi ích hợp pháp bị xâm phạm (trừ trường hợp tại điểm e khoản 1 Điều 237).",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_064",
+  "question": "Nội dung khoản 1 Điều 113 Bộ luật Lao động 2019 là gì?",
+  "type": "direct",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu113_Khoan1"
+  ],
+  "reference_answer": "Người lao động làm việc đủ 12 tháng cho một người sử dụng lao động được nghỉ hằng năm hưởng nguyên lương: 12 ngày làm việc (điều kiện bình thường); 14 ngày (chưa thành niên, khuyết tật, công việc nặng nhọc, độc hại, nguy hiểm); 16 ngày (công việc đặc biệt nặng nhọc, độc hại, nguy hiểm).",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_065",
+  "question": "Theo Điều 98 BLLĐ 2019, làm thêm giờ vào ngày nghỉ lễ, tết được trả lương ít nhất bao nhiêu phần trăm?",
+  "type": "direct",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2019_Dieu98_Khoan1"
+  ],
+  "reference_answer": "Ít nhất 300%, chưa kể tiền lương ngày lễ, tết, ngày nghỉ có hưởng lương đối với người lao động hưởng lương ngày.",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_066",
+  "question": "Theo Bộ luật Lao động 2012 (Luật số 10/2012/QH13), Điều 104 quy định thời giờ làm việc bình thường như thế nào?",
+  "type": "direct",
+  "domain": "lao_dong",
+  "event_date": null,
+  "gold_citations": [
+   "BLLD2012_Dieu104"
+  ],
+  "reference_answer": "Không quá 08 giờ trong 01 ngày và 48 giờ trong 01 tuần; nếu quy định theo tuần thì không quá 10 giờ trong 01 ngày và 48 giờ trong 01 tuần (khuyến khích tuần 40 giờ); không quá 06 giờ trong 01 ngày với công việc đặc biệt nặng nhọc, độc hại, nguy hiểm. (Bộ luật này đã hết hiệu lực từ 01/01/2021.)",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ },
+ {
+  "id": "M_067",
+  "question": "Điều 306 Luật Thương mại 2005 cho bên bị vi phạm quyền gì khi bên kia chậm thanh toán?",
+  "type": "direct",
+  "domain": "thuong_mai",
+  "event_date": null,
+  "gold_citations": [
+   "LTM2005_Dieu306"
+  ],
+  "reference_answer": "Quyền yêu cầu trả tiền lãi trên số tiền chậm trả theo lãi suất nợ quá hạn trung bình trên thị trường tại thời điểm thanh toán tương ứng với thời gian chậm trả, trừ trường hợp có thỏa thuận khác hoặc pháp luật có quy định khác.",
+  "source": "manual",
+  "checked_by": "Dat",
+  "drafted_by": "Claude"
+ }
+]

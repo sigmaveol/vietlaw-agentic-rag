@@ -41,9 +41,20 @@ def rrf(rankings, k=RRF_K):
 
 
 def make_reranker(model=RERANK_MODEL):
-    """Tạo hàm chấm điểm cross-encoder: nhận (query, list[str]) trả list[float]. Tải mô hình lần đầu rất chậm."""
+    """Tạo hàm chấm điểm cross-encoder: nhận (query, list[str]) trả list[float] (ưu tiên GPU FP16 nếu có CUDA)."""
+    import torch
     from sentence_transformers import CrossEncoder
-    encoder = CrossEncoder(model, max_length=512)
+    from src.ingestion.index import detect_inference_device
+
+    device = detect_inference_device()
+    if device == "cuda":
+        try:
+            encoder = CrossEncoder(model, max_length=512, device="cuda", model_kwargs={"torch_dtype": torch.float16})
+        except TypeError:
+            encoder = CrossEncoder(model, max_length=512, device="cpu")
+            encoder.model = encoder.model.half().to("cuda")
+    else:
+        encoder = CrossEncoder(model, max_length=512, device="cpu")
     return lambda query, texts: [float(s) for s in encoder.predict([(query, t) for t in texts])]
 
 

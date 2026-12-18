@@ -1,0 +1,33 @@
+{
+  "answer": "Có. Bên chậm trả tiền phải trả lãi trên số tiền chậm trả, tương ứng với thời gian chậm trả [BLDS2015_Dieu357_Khoan1]. Lãi suất do các bên thỏa thuận nhưng không vượt mức tại khoản 1 Điều 468; nếu không thỏa thuận thì áp dụng khoản 2 Điều 468 [BLDS2015_Dieu357_Khoan2].",
+  "refused": false,
+  "citations": [
+    {
+      "chunk_id": "BLDS2015_Dieu357_Khoan1",
+      "document": "Bộ luật Dân sự 2015",
+      "article": "Điều 357",
+      "clause": "Khoản 1",
+      "content": "Trường hợp bên có nghĩa vụ chậm trả tiền thì bên đó phải trả lãi đối với số tiền chậm trả tương ứng với thời gian chậm trả."
+    },
+    {
+      "chunk_id": "BLDS2015_Dieu357_Khoan2",
+      "document": "Bộ luật Dân sự 2015",
+      "article": "Điều 357",
+      "clause": "Khoản 2",
+      "content": "Lãi suất phát sinh do chậm trả tiền được xác định theo thỏa thuận của các bên nhưng không được vượt quá mức lãi suất được quy định tại khoản 1 Điều 468 của Bộ luật này; nếu không có thỏa thuận thì thực hiện theo quy định tại khoản 2 Điều 468 của Bộ luật này."
+    }
+  ],
+  "retrieved_chunks": [
+    {"chunk_id": "BLDS2015_Dieu357_Khoan1", "score": 0.91},
+    {"chunk_id": "BLDS2015_Dieu357_Khoan2", "score": 0.87},
+    {"chunk_id": "BLDS2015_Dieu468_Khoan1", "score": 0.62}
+  ],
+  "trace": [
+    {"node": "route", "output": {"route_type": "situational", "event_date": null, "direct_ref": null}, "ms": 820, "llm_calls": 1},
+    {"node": "retrieve", "output": {"queries": ["Bên mua trả tiền chậm có phải trả lãi không?"], "evidence": ["BLDS2015_Dieu357_Khoan1", "BLDS2015_Dieu357_Khoan2", "BLDS2015_Dieu468_Khoan1"]}, "ms": 5400, "llm_calls": 0},
+    {"node": "grade", "output": {"sufficient": true, "rewrite": false}, "ms": 760, "llm_calls": 1},
+    {"node": "generate", "output": {"insufficient": false, "n_generations": 1}, "ms": 2100, "llm_calls": 1},
+    {"node": "verify", "output": {"removed": [], "regenerate": false, "unsupported": [], "refused": false}, "ms": 900, "llm_calls": 1}
+  ]
+}
+

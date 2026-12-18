@@ -7,7 +7,6 @@ Tuân thủ kiến trúc `ADR-001`:
 - Ở chế độ triển khai sản phẩm qua `DATABASE_URL=postgresql+psycopg://...`, engine khởi tạo
   với `pool_pre_ping=True` mà không gài bất kỳ câu lệnh đặc thù SQLite nào.
 """
-
 from __future__ import annotations
 
 from collections.abc import Iterator

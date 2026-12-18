@@ -1,12 +1,10 @@
-"""Giao diện cơ sở cho trình thu thập nguồn pháp luật chính thống: 
-tuân thủ robots.txt, giãn cách lịch sự và dừng ngay khi gặp CAPTCHA/anti-bot."""
-
+"""Giao diện cơ sở cho trình thu thập nguồn pháp luật chính thống: tuân thủ robots.txt, giãn cách lịch sự và dừng ngay khi gặp CAPTCHA/anti-bot."""
 from __future__ import annotations
 
-import time
 from abc import ABC, abstractmethod
 from dataclasses import dataclass, field
-from typing import Any
+import time
+from typing import TYPE_CHECKING, Any
 from urllib.parse import urlparse
 from urllib.robotparser import RobotFileParser
 
@@ -14,6 +12,9 @@ import httpx
 
 from src.core.exceptions import SyncConnectorError
 from src.storage.repositories import utc_now_iso
+
+if TYPE_CHECKING:
+    from src.data_platform.discovery import DiscoveredItem
 
 DEFAULT_USER_AGENT = "VNLegalQA-AcademicResearchBot/2.0 (+polite-sync; respects-robots-txt)"
 _ANTIBOT_MARKERS: tuple[str, ...] = (
@@ -25,6 +26,7 @@ _ANTIBOT_MARKERS: tuple[str, ...] = (
     "just a moment...",
     "attention required! | cloudflare",
 )
+
 
 class AntiBotBlockedError(SyncConnectorError):
     """Ném ra ngay lập tức khi cổng nguồn bật trang xác thực CAPTCHA / anti-bot (tuyệt đối không vượt rào)."""
@@ -66,14 +68,24 @@ def detect_antibot_challenge(response: httpx.Response) -> bool:
         return True
     return False
 
+
 class LegalSourceConnector(ABC):
-    """Giao diện trừu tượng cho mọi nguồn đồng bộ dữ liệu pháp luật."""
+    """Giao diện trừu tượng cho mọi nguồn đồng bộ dữ liệu pháp luật (hỗ trợ cả khám phá 2 pha và thu thập trực tiếp)."""
 
     portal_name: str = "abstract"
+
+    def discover(self) -> list[DiscoveredItem]:
+        """Pha 1: Tự động tìm kiếm / quét trang danh mục để bóc tách danh sách `ItemID` trước khi tải toàn văn."""
+        return []
+
+    def fetch_single(self, item: DiscoveredItem) -> FetchedDocumentItem:
+        """Pha 2: Tải toàn văn, thuộc tính và lược đồ cho một `DiscoveredItem` đã vượt qua bước sàng lọc."""
+        raise NotImplementedError(f"{type(self).__name__} chưa cài đặt fetch_single().")
 
     @abstractmethod
     def fetch_items(self) -> list[FetchedDocumentItem]:
         """Thu thập danh sách tài liệu từ nguồn được cấu hình."""
+
 
 class PoliteHttpConnector(LegalSourceConnector):
     """Trình thu thập HTTP lịch sự: kiểm tra `robots.txt`, giãn cách nhịp gọi và tôn trọng rào cản anti-bot."""

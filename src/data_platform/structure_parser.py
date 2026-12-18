@@ -181,7 +181,26 @@ def build_units_and_chunks(
     units: list[UnitRecord] = []
     chunks: list[ChunkRecord] = []
     order_counter = 0
-    v_prefix = f"{doc_id}_{version_id}" if version_id and version_id != "v1" else doc_id
+    if not version_id or version_id in {"v1", f"{doc_id}_v1"}:
+        v_prefix = doc_id
+    elif version_id.startswith(f"{doc_id}_"):
+        v_prefix = version_id
+    else:
+        v_prefix = f"{doc_id}_{version_id}"
+
+    seen_uids: dict[str, int] = {}
+    seen_cids: dict[str, int] = {}
+    node_uid_map: dict[int, str] = {}
+
+    def _unique_uid(base: str) -> str:
+        cnt = seen_uids.get(base, 0) + 1
+        seen_uids[base] = cnt
+        return base if cnt == 1 else f"{base}_pl{cnt}"
+
+    def _unique_cid(base: str) -> str:
+        cnt = seen_cids.get(base, 0) + 1
+        seen_cids[base] = cnt
+        return base if cnt == 1 else f"{base}_pl{cnt}"
 
     def _slug(val: str) -> str:
         return re.sub(r"\s+", "_", val.strip())
@@ -203,25 +222,27 @@ def build_units_and_chunks(
             cur_article_uid = article_uid
 
             if node.level is UnitLevel.PART:
-                uid = f"{v_prefix}_Phan{_slug(node.number)}_{idx}"
+                uid = _unique_uid(f"{v_prefix}_Phan{_slug(node.number)}_{idx}")
             elif node.level is UnitLevel.CHAPTER:
-                uid = f"{v_prefix}_Chuong{_slug(node.number)}"
+                uid = _unique_uid(f"{v_prefix}_Chuong{_slug(node.number)}")
                 cur_chapter = f"Chương {node.number}" + (f" ({node.title})" if node.title else "")
             elif node.level is UnitLevel.SECTION:
                 base = parent_id or v_prefix
-                uid = f"{base}_Muc{_slug(node.number)}"
+                uid = _unique_uid(f"{base}_Muc{_slug(node.number)}")
                 cur_section = f"Mục {node.number}" + (f" ({node.title})" if node.title else "")
             elif node.level is UnitLevel.SUBSECTION:
                 base = parent_id or v_prefix
-                uid = f"{base}_TieuMuc{_slug(node.number)}"
+                uid = _unique_uid(f"{base}_TieuMuc{_slug(node.number)}")
             elif node.level is UnitLevel.ARTICLE:
-                uid = f"{v_prefix}_Dieu{_slug(node.number)}"
+                uid = _unique_uid(f"{v_prefix}_Dieu{_slug(node.number)}")
                 cur_article = node
                 cur_article_uid = uid
             elif node.level is UnitLevel.CLAUSE:
-                uid = f"{article_uid}_Khoan{_slug(node.number)}"
+                uid = _unique_uid(f"{article_uid}_Khoan{_slug(node.number)}")
             else:
-                uid = f"{parent_id}_Diem{_slug(node.number)}"
+                uid = _unique_uid(f"{parent_id}_Diem{_slug(node.number)}")
+
+            node_uid_map[id(node)] = uid
 
             body_for_hash = f"{node.title}\n{node.text}".strip()
             units.append(
@@ -261,7 +282,7 @@ def build_units_and_chunks(
                     head = " - ".join(p for p in (doc_title, art_label, node.title or None) if p)
                     chunks.append(
                         ChunkRecord(
-                            chunk_id=f"{doc_id}_Dieu{_slug(node.number)}",
+                            chunk_id=_unique_cid(f"{doc_id}_Dieu{_slug(node.number)}"),
                             content=preamble_text,
                             contextualized_content=f"{head}\n{preamble_text}",
                             unit_id=uid,
@@ -284,7 +305,7 @@ def build_units_and_chunks(
                     )
 
                 for cl in clause_nodes:
-                    cl_uid = f"{uid}_Khoan{_slug(cl.number)}"
+                    cl_uid = node_uid_map.get(id(cl), f"{uid}_Khoan{_slug(cl.number)}")
                     cl_lines = [cl.text] if cl.text else []
                     for pt in cl.children:
                         if pt.level is UnitLevel.POINT:
@@ -297,7 +318,7 @@ def build_units_and_chunks(
                     head = " - ".join(p for p in (doc_title, art_label, node.title or None, cl_label) if p)
                     chunks.append(
                         ChunkRecord(
-                            chunk_id=f"{doc_id}_Dieu{_slug(node.number)}_Khoan{_slug(cl.number)}",
+                            chunk_id=_unique_cid(f"{doc_id}_Dieu{_slug(node.number)}_Khoan{_slug(cl.number)}"),
                             content=cl_content,
                             contextualized_content=f"{head}\n{cl_content}",
                             unit_id=cl_uid,
@@ -325,7 +346,7 @@ def build_units_and_chunks(
                     head_art = " - ".join(p for p in (doc_title, art_label, node.title or None) if p)
                     chunks.append(
                         ChunkRecord(
-                            chunk_id=f"{doc_id}_Dieu{_slug(node.number)}__article",
+                            chunk_id=_unique_cid(f"{doc_id}_Dieu{_slug(node.number)}__article"),
                             content=full_text,
                             contextualized_content=f"{head_art}\n{full_text}",
                             unit_id=uid,

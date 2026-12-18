@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.idea/
+.vscode/
+chroma_db/
+chroma_db*/
+chroma_db*.zip
+qdrant_storage/
+!data/processed/.gitkeep
+data/legal_platform.db*
+data/sync_inbox/*
+!data/sync_inbox/.gitkeep
+.cache/
+.superpowers/
+AGENTS.md
+project-management/reports/QA_REPORT_M1.md
+docs/demo/.architecture-preview.png
+zalo-ai-legal-text-retrieval-vn/
+projecct-management/
+CLAUDE.md
+
+# file khóa của OnlyOffice/LibreOffice khi đang mở tài liệu
+.~lock.*#
